@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="title">
+  <title id="title">Integrated Solutions</title>
+  <defs>
+    <pattern id="leftLines" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="8" fill="#93A83A"/>
+    </pattern>
+    <pattern id="rightLines" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="8" height="18" fill="#D4DE20"/>
+    </pattern>
+    <clipPath id="leftCircle"><circle cx="250" cy="96" r="86"/></clipPath>
+    <clipPath id="rightCircle"><circle cx="390" cy="96" r="86"/></clipPath>
+  </defs>
+  <rect x="164" y="10" width="172" height="172" fill="url(#leftLines)" clip-path="url(#leftCircle)"/>
+  <rect x="304" y="10" width="172" height="172" fill="url(#rightLines)" clip-path="url(#rightCircle)"/>
+  <path d="M320 28 C365 62 365 130 320 164 C275 130 275 62 320 28Z" fill="#174B57"/>
+  <text x="320" y="232" text-anchor="middle" fill="#174B57" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="300" letter-spacing="5">INTEGRATED | SOLUTIONS</text>
+</svg>

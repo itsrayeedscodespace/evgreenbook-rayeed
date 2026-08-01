@@ -1,0 +1,1 @@
+{"indexes":[{"collectionGroup":"recommendation","queryScope":"COLLECTION","fields":[{"fieldPath":"cityKey","order":"ASCENDING"},{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"}]}],"fieldOverrides":[]}

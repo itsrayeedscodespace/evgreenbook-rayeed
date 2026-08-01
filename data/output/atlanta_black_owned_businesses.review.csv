@@ -1,0 +1,507 @@
+action,name,source,source_row,matched_id,reason
+KEPT,The Busy Bee Cafe,original,2,atl_6a066ed7863c5fd2,
+KEPT,Portrait Coffee,original,3,atl_a695f0d30ffdb645,
+KEPT,Village Books,original,4,atl_c370b299f38af6ac,
+KEPT,Irie Mon Cafe,original,5,atl_7595e9c1df5bf7d0,
+KEPT,Afröcafé West End,original,6,atl_dc368d98824aaf3f,
+KEPT,44th & 3rd Bookseller,original,7,atl_7640bc7610f0f19c,
+KEPT,Soul Vegetarian No. 2,original,8,atl_805fa8c2fb9a4216,
+KEPT,COFFEE WAS BLACK,original,9,atl_59da9934610820ba,
+KEPT,J.W. Honey's Brunch & Juice Bar,original,10,atl_5adcd1a19e6bfc2b,
+KEPT,Urban Grind,original,11,atl_c662d66c5df2db08,
+KEPT,For Keeps Bookstore,original,12,atl_d76a349a1657d719,
+KEPT,Auntie Vee's Kitchen,original,13,atl_000f2b185fdd2d3e,
+KEPT,The Black Coffee Company,original,14,atl_7fb672746e19720d,
+KEPT,Onyx Bookstore Cafe,original,15,atl_7ec410e7df492747,
+KEPT,Cafe Kulture,original,16,atl_7028e8b0463ab3ed,
+KEPT,Black Coffee Atlanta,original,17,atl_1783f359783e5fd8,
+KEPT,A Small Place Bookshop,original,18,atl_bbffa752db24ff6b,
+KEPT,Sistahritas,original,19,atl_50a96bd1089e5d47,
+KEPT,Black Coffee ATL,original,20,atl_b0cc689137d11499,
+KEPT,Atlanta Breakfast Club,original,21,atl_b02c551c6766e9ac,
+KEPT,Mary Mac's Tea Room,original,22,atl_4f261e1cefb781e4,
+KEPT,Rahim's Seafood,original,23,atl_4d76d6d62a7123d1,
+KEPT_REPAIRED,"Tom, Dick & Hank",original,24,atl_617202a4ea38651d,Joined 2 unquoted name fragments
+KEPT,Atlantucky Brewing,original,25,atl_c914f6c0468536ab,
+KEPT,V12 Restaurant,original,26,atl_ecee0b0079fbccd9,
+KEPT,The James Room,original,27,atl_8087db398663f7db,
+KEPT,J'ouvert Caribbean Kitchen,original,28,atl_f4d90831f5e35925,
+KEPT,Jerks Caribbean Grill,original,29,atl_3ae33b8904d38e51,
+KEPT,JD's Summerhill Variety Deli,original,30,atl_603f0a358686f1b0,
+KEPT,Miss Conduck,original,31,atl_6e1882033c28f539,
+KEPT,Annie Laura's Kitchen,original,32,atl_e844b477bcd10af3,
+KEPT,A1 Soul Food,original,33,atl_c7242735f7547ed9,
+KEPT,Soulbox Soul Food,original,34,atl_84c220439ce2dd6c,
+KEPT,The Standard Kitchen,original,35,atl_a267f4b00c66af1a,
+KEPT,This Is It Southern Kitchen,original,36,atl_d238871ecb428aa0,
+KEPT,Beautiful Restaurant,original,37,atl_86340bd808df8f06,
+KEPT,Cafe Circa,original,38,atl_60ade50393213c6e,
+KEPT,Boogalou Restaurant,original,39,atl_a71bf98cfcce6845,
+KEPT,The BQE Restaurant,original,40,atl_8c26ece6cec7615f,
+KEPT,Chanterelles,original,41,atl_1282c509cdb8894b,
+KEPT,D'Juan's Bistro,original,42,atl_736f1bcdca722d59,
+KEPT,Gocha's Breakfast Bar,original,43,atl_7a616d0a6ffe2f5e,
+KEPT_REPAIRED,404 Coffee,original,44,atl_5a0deb205d9f5ad1,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Brooklyn Tea,original,45,atl_e443465058cc2deb,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Kupcakerie,original,46,atl_c5094883844f4f37,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Sweet Red Peach,original,47,atl_df3d99655a76a7b8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Tassili's Raw Reality Cafe,original,48,atl_55e31ca7a37d8faa,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Paschal's Restaurant,original,49,atl_14741166cf50e3c5,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Hippin' Hops Brewery,original,50,atl_5be6c6f610bd921f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Breakfast At Barney's,original,51,atl_40979b9c34e52438,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bomb Biscuit,original,52,atl_46fd52376bd7a727,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Twisted Soul Cookhouse & Pours,original,53,atl_d5e5ca6e608afb6b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Desta Ethiopian Kitchen,original,54,atl_72504f70962f939c,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,404 Social,original,55,atl_d50f8e0cdedb0951,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Toast on Lenox,original,56,atl_f154d0c5f8dcc008,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Breakfast Boys,original,57,atl_f5f010ab2803ce46,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Pit Boss BBQ,original,58,atl_3dad7648ded91e43,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Oreatha's at The Point,original,59,atl_1ad828693eed6162,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Oreatha's Coffee,original,60,atl_978b3ab8ba512b6d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Southern National,original,61,atl_75d300b1a1cb8210,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Auburn Angel,original,62,atl_550cd39c8fa49ee9,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Oreatha's Restaurant,original,63,atl_bedd0dd837b9ca32,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,JD's Summerhill Variety Deli,original,64,atl_603f0a358686f1b0,Same normalized name and address/city
+KEPT_REPAIRED,Miss Icey's Kitchen,original,65,atl_a4797f8bc7bfe54e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bomb Biscuits Co.,original,66,atl_5a8488a2c5375167,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Buttersweet Bakery,original,67,atl_f52b5d8251136d0e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Thomas Bakery,original,68,atl_eb363a151c26af8d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Cakes By Keon,original,69,atl_7a6cd3a4126a8444,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Jerk Vybes,original,70,atl_15e50c410f415957,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Consume and Confess,original,71,atl_17e7ec213682098b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Brave + Kind Bookshop,original,72,atl_6f9801c546acda51,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Onyx Bookstore Cafe,original,73,atl_7ec410e7df492747,Same normalized name and address/city
+KEPT_REPAIRED,Cafe Bartique,original,74,atl_49bcfa483afef4d9,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,404 Coffee,original,75,atl_5a0deb205d9f5ad1,Same normalized name and address/city
+MERGED_DUPLICATE,Brooklyn Tea,original,76,atl_e443465058cc2deb,Same normalized name and address/city
+MERGED_DUPLICATE,Kupcakerie,original,77,atl_c5094883844f4f37,Same normalized name and address/city
+MERGED_DUPLICATE,Sweet Red Peach,original,78,atl_df3d99655a76a7b8,Same normalized name and address/city
+MERGED_DUPLICATE,Tassili's Raw Reality Cafe,original,79,atl_55e31ca7a37d8faa,Same normalized name and address/city
+KEPT_REPAIRED,Paschal's,original,80,atl_2539846f9a83a2cc,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Hippin' Hops Brewery,original,81,atl_5be6c6f610bd921f,Same normalized name and address/city
+MERGED_DUPLICATE,Breakfast At Barney's,original,82,atl_40979b9c34e52438,Same normalized name and address/city
+MERGED_DUPLICATE,Bomb Biscuit,original,83,atl_46fd52376bd7a727,Same normalized name and address/city
+MERGED_DUPLICATE,Twisted Soul Cookhouse & Pours,original,84,atl_d5e5ca6e608afb6b,Same normalized name and address/city
+MERGED_DUPLICATE,Desta Ethiopian Kitchen,original,85,atl_72504f70962f939c,Same normalized name and address/city
+MERGED_DUPLICATE,Toast on Lenox,original,86,atl_f154d0c5f8dcc008,Same normalized name and address/city
+MERGED_DUPLICATE,Breakfast Boys,original,87,atl_f5f010ab2803ce46,Same normalized name and address/city
+MERGED_DUPLICATE,Pit Boss BBQ,original,88,atl_3dad7648ded91e43,Same normalized name and address/city
+MERGED_DUPLICATE,Oreatha's at The Point,original,89,atl_1ad828693eed6162,Same normalized name and address/city
+MERGED_DUPLICATE,Southern National,original,90,atl_75d300b1a1cb8210,Same normalized name and address/city
+MERGED_DUPLICATE,Auburn Angel,original,91,atl_550cd39c8fa49ee9,Same normalized name and address/city
+MERGED_DUPLICATE,Miss Icey's Kitchen,original,92,atl_a4797f8bc7bfe54e,Same normalized name and address/city
+MERGED_DUPLICATE,Buttersweet Bakery,original,93,atl_f52b5d8251136d0e,Same normalized name and address/city
+MERGED_DUPLICATE,Thomas Bakery,original,94,atl_eb363a151c26af8d,Same normalized name and address/city
+MERGED_DUPLICATE,Cakes By Keon,original,95,atl_7a6cd3a4126a8444,Same normalized name and address/city
+KEPT_REPAIRED,Cakes & Treats of Atlanta,original,96,atl_1d96e5933b28a352,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Consume and Confess,original,97,atl_17e7ec213682098b,Same normalized name and address/city
+MERGED_DUPLICATE,Urban Grind,original,98,atl_c662d66c5df2db08,Same normalized name and address/city
+KEPT_REPAIRED,The Black Coffee Company (Morehouse),original,99,atl_33c70ed165eb063a,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,COFFEE WAS BLACK,original,100,atl_59da9934610820ba,Same normalized name and address/city
+MERGED_DUPLICATE,Village Books,original,101,atl_c370b299f38af6ac,Same normalized name and address/city
+KEPT_REPAIRED,For Keeps Books,original,102,atl_91c6cbf72057990b,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Brave + Kind Bookshop,original,103,atl_6f9801c546acda51,Same normalized name and address/city
+KEPT_REPAIRED,Q-Time Restaurant,original,104,atl_fde00302264a5991,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Southern National,original,105,atl_75d300b1a1cb8210,Same normalized name and address/city
+KEPT_REPAIRED,Milk & Honey Restaurant,original,106,atl_3afa78f3ad89fb76,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Real Milk & Honey,original,107,atl_ebbdd4b255c8860e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Slutty Vegan ATL (Edgewood),original,108,atl_c2599c27bf9ed94d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Slutty Vegan ATL (Jonesboro Rd),original,109,atl_791d33b14cb17134,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Beautiful Restaurant,original,110,atl_b0db50e41bb736ee,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Virgil's Gullah Kitchen & Bar,original,111,atl_69ed69fba668b507,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Rock Steady ATL,original,112,atl_469ac7e77b1fd31e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Spice House,original,113,atl_7c95ddb49a14712a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Fin & Feathers,original,114,atl_58674113e15d0d0e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Negril ATL,original,115,atl_2cf40046b6ea1da5,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Breakfast Bar,original,116,atl_bd551401273af29b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Escobar Restaurant & Tapas,original,117,atl_1a496658a352bd65,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Suite Food Lounge,original,118,atl_4deb6c07f860e698,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Harold's Chicken & Ice Bar,original,119,atl_1c30bb95e93ce824,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Fellaship ATL,original,120,atl_0705413231cbb7fb,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Just Loaf'n,original,121,atl_8579d5f4b174710b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Sober Social,original,122,atl_fa92f387afeb6f2c,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Chef Rob's Caribbean Cafe,original,123,atl_adacd5038075182e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Caribbean Chicken & Fish,original,124,atl_604fac53a0295f79,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,West End Coffee Company,original,125,atl_70529ec91e2de90a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Mangos Caribbean Restaurant,original,126,atl_73d9442302858ea2,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Gocha's Tapas Bar,original,127,atl_625ad1efe0c7baaf,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Busy Bee West,original,128,atl_f65ff20ddb338da8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Taste of Tropical,original,129,atl_35c0b4924f65dacc,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Old Lady Gang Camp Creek,original,130,atl_d67c216e477d8ede,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Old Lady Gang Castleberry,original,131,atl_1099679a1a045ecc,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Old Lady Gang Midtown,original,132,atl_5db4df390a1bf1d8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Puff & Petals,original,133,atl_6345b46eab5a3d14,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Parlay Savory Saloon,original,134,atl_924f49a9136b0305,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Dat Fire Jerk Chicken,original,135,atl_a8aa86247d167a80,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Jamrock Restaurant,original,136,atl_53bdd8a70f26e868,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Caribbean Fiesta,original,137,atl_012354ada91f1aef,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Chef Kulture,original,138,atl_d79d6534133ae4d0,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Ms. Icey's Kitchen,original,139,atl_1f4e4f45fe519696,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Phoenix & Dragon Tea House,original,140,atl_7f31ad2dbffc62a4,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Just Add Honey Tea Company,original,141,atl_ff41301ddec7fa47,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Tastee Spoon,original,142,atl_f9667360d3c907e6,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,D Cafe and Catering,original,143,atl_40d2a3b8322d7e42,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,44th & 3rd Bookseller,original,144,atl_7640bc7610f0f19c,Same normalized name and address/city
+MERGED_DUPLICATE,Village Books,original,145,atl_c370b299f38af6ac,Same normalized name and address/city
+MERGED_DUPLICATE,For Keeps Bookstore,original,146,atl_d76a349a1657d719,Same normalized name and address/city
+MERGED_DUPLICATE,Brave + Kind Bookshop,original,147,atl_6f9801c546acda51,Same normalized name and address/city
+MERGED_DUPLICATE,Onyx Bookstore Cafe,original,148,atl_7ec410e7df492747,Same normalized name and address/city
+KEPT_REPAIRED,Tropical Strandz Salon,original,149,atl_6aeed0ddf11436e3,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Swella Braid Bar,original,150,atl_8bec0f89d3960ede,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Beauty Regimen Salon,original,151,atl_20a34f0bc96cbcb7,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Rootsei Natural Hair Salon & Spa,original,152,atl_91e9cb55b95d8105,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Taylor2u Kutz,original,153,atl_de75cbb63c5dc1a7,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Yo Benny Cutz,original,154,atl_48ed7ed8e5aacd37,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,KING GHOST Private Barber,original,155,atl_7a7a23d18a92e707,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,R'House Fitness,original,156,atl_a358048a39ee8b58,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Custom Core Fitness,original,157,atl_716d7d605ed29cb0,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,FXS Body Factory,original,158,atl_add007d761295d0b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Gauge Fitness,original,159,atl_47cbf31d31c6be91,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,JTM Fitness,original,160,atl_3a598f0967fe99e8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Gallery Anderson Smith,original,161,atl_19c5a70d1566aa49,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Black Art In America Gallery,original,162,atl_93668c7e3cc310ec,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,African Diaspora Art Museum of Atlanta,original,163,atl_ddfc8082317f2c56,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Stuff We Wanna Say,original,164,atl_d78e2a062e9f005b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Repeat Atlanta,original,165,atl_3ebc428b7a9d81f2,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Big Peach Running Co.,original,166,atl_ba00069d3b8d47bd,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Celestial Spa,original,167,atl_a1f5dac647d51103,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,D'lor Salon & Spa,original,168,atl_5ca48a10eff880dd,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,FACE FOUNDRIÉ,original,169,atl_8219e2d61a75ff4f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Swem School,original,170,atl_0fafd3899ab3a8f3,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Lofinda Luxury Candles,original,171,atl_76ee09608577ce50,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Space Queen,original,172,atl_3cc05dabf1bbd87f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Hot 107.9 (WHTA),original,173,atl_24acefe17492bfe6,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Pressed Salon,original,174,atl_36e3740b14a5e33f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,King James Barbershop,original,175,atl_abb28ec150b2f8be,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Nubiance Salon & Spa,original,176,atl_4ada826a5b7db84d,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Tropical Strandz Salon,original,177,atl_6aeed0ddf11436e3,Same normalized name and address/city
+MERGED_DUPLICATE,Swella Braid Bar,original,178,atl_8bec0f89d3960ede,Same normalized name and address/city
+MERGED_DUPLICATE,The Beauty Regimen Salon,original,179,atl_20a34f0bc96cbcb7,Same normalized name and address/city
+MERGED_DUPLICATE,Rootsei Natural Hair Salon & Spa,original,180,atl_91e9cb55b95d8105,Same normalized name and address/city
+MERGED_DUPLICATE,Taylor2u Kutz,original,181,atl_de75cbb63c5dc1a7,Same normalized name and address/city
+MERGED_DUPLICATE,Yo Benny Cutz,original,182,atl_48ed7ed8e5aacd37,Same normalized name and address/city
+MERGED_DUPLICATE,KING GHOST Private Barber,original,183,atl_7a7a23d18a92e707,Same normalized name and address/city
+KEPT_REPAIRED,Gymnetics Fitness,original,184,atl_1ecd1081588d7d3e,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,R'House Fitness,original,185,atl_a358048a39ee8b58,Same normalized name and address/city
+MERGED_DUPLICATE,Custom Core Fitness,original,186,atl_716d7d605ed29cb0,Same normalized name and address/city
+MERGED_DUPLICATE,FXS Body Factory,original,187,atl_add007d761295d0b,Same normalized name and address/city
+MERGED_DUPLICATE,Black Art In America Gallery,original,188,atl_93668c7e3cc310ec,Same normalized name and address/city
+MERGED_DUPLICATE,Gallery Anderson Smith,original,189,atl_19c5a70d1566aa49,Same normalized name and address/city
+MERGED_DUPLICATE,African Diaspora Art Museum of Atlanta,original,190,atl_ddfc8082317f2c56,Same normalized name and address/city
+KEPT_REPAIRED,Omenala Griot Afrocentric Museum,original,191,atl_4d9731335422b6a2,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,APEX Museum,original,192,atl_ba82327140c695b5,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Spelman College Museum of Fine Art,original,193,atl_67e43c92fc38dd69,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Stuff We Wanna Say,original,194,atl_d78e2a062e9f005b,Same normalized name and address/city
+MERGED_DUPLICATE,Repeat Atlanta,original,195,atl_3ebc428b7a9d81f2,Same normalized name and address/city
+KEPT_REPAIRED,Oberon Asscher,original,196,atl_80e94c8e2918d3e9,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Big Peach Running Co.,original,197,atl_ba00069d3b8d47bd,Same normalized name and address/city
+MERGED_DUPLICATE,Celestial Spa,original,198,atl_a1f5dac647d51103,Same normalized name and address/city
+MERGED_DUPLICATE,FACE FOUNDRIÉ,original,199,atl_8219e2d61a75ff4f,Same normalized name and address/city
+MERGED_DUPLICATE,D'lor Salon & Spa,original,200,atl_5ca48a10eff880dd,Same normalized name and address/city
+MERGED_DUPLICATE,Hot 107.9 (WHTA),original,201,atl_24acefe17492bfe6,Same normalized name and address/city
+KEPT_REPAIRED,Auburn Avenue Research Library,original,202,atl_4bc7f4d3f79d1324,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,National Black Arts Festival,original,203,atl_7b61ed621dd38a81,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,640 West Community Cafe,original,204,atl_87f466e553d79b56,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Afrocentric Network,original,205,atl_bf495f2f80a55e69,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,All About Hair Salon,original,206,atl_acc64295dc79af8a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Area West Realty,original,207,atl_cad0e33020e415b1,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bakari's Pizza & Kava Lounge,original,208,atl_0b5c59a06b838d04,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bobby Dolls,original,209,atl_abe51b82d18942ea,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Caribbean Delights,original,210,atl_ef9b206c45637df4,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Clutch Bicycle Shop,original,211,atl_b3aec1a70c08b7a7,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,D Cafe,original,212,atl_73d7f1e8568d7463,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Dendera Cosmetics,original,213,atl_bd75bfa4335847de,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Exotic Pink Fox,original,214,atl_453d9df5e6a0de9d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Gallery 992,original,215,atl_6a8382ad58312a68,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Healthful Essence,original,216,atl_c4d8c4e272794781,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Honey Kouture,original,217,atl_bd50c97c19a46611,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,IWA Lifestyle,original,218,atl_6f1b3e5ebe3a6f81,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Kubuni Afrique,original,219,atl_b0452f47890bc27a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,LA's Creationz,original,220,atl_c1cd2bf1cf13028b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Lea's Boutique,original,221,atl_350caa8175772491,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Living Life Home Care,original,222,atl_8b00d34b5ba7e3e3,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Mini Flea Market,original,223,atl_33c6503ecec0bfbd,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,My Potato Factory,original,224,atl_e9aa123527b505bb,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Photo Restoration,original,225,atl_de14cb5158adf72c,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Platinum Salon Suites,original,226,atl_3eded9dc70e41b0a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Precision Auto,original,227,atl_c35b41d1a38ffe78,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Rental One Source Affiliates,original,228,atl_e4c124227bb91b6a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Royal Crown,original,229,atl_72d88f08ffea9b5d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Sanktuari of Self,original,230,atl_c7e52bd850e66845,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Shrine of the Black Madonna,original,231,atl_30d212918ca3bc92,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Wade Group Concierge,original,232,atl_1be64cad40692c8b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Black Art in America,original,233,atl_af14a583bba8dc55,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Ballethnic Dance Company,original,234,atl_ab25b262e8eb36ef,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Feet Retreat Spa,original,235,atl_606f6f1ecea0cbf7,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Cafe Resistance,original,236,atl_018f5d7f7f0bf537,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Book Cellar,original,237,atl_d16a00fa378272ab,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Atlanta Influences Everything,original,238,atl_2b5414e84dc7442f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,A Ma Maniére,original,239,atl_3c52fb840981f90e,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Pressed ATL,original,240,atl_adfec36a5cbddf28,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Souk Bō'hēmian + Nō•mad,original,241,atl_f7bfceb0e7a2a106,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,TAGS Boutique,original,242,atl_93fd5cbb66eabe6d,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Versus ATL,original,243,atl_15355152e9949012,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Village at PCM,original,244,atl_ab84bcbe7029a1fc,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Village Retail,original,245,atl_82a96dadd8415ee8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,ZuCot Gallery,original,246,atl_c73f6419ada471a1,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bridge Boutique,original,247,atl_fac9d01184c262ad,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Westside Creamery,original,248,atl_de57b1064e2c4d00,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Just Add Honey Tea Company,original,249,atl_ff41301ddec7fa47,Same normalized name and address/city
+KEPT_REPAIRED,Iwi Fresh Garden Day Spa,original,250,atl_49da94b45bb903e0,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Honeysuckle Moon,original,251,atl_81258534caea9006,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Respire Massage & Spa,original,252,atl_ebb4dbdcb2f9f09b,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,OMGBooth,original,253,atl_0b169ff2eabe6a40,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,That's a Wrap,original,254,atl_c3078e2798249fa8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Citizens Trust Bank,original,255,atl_9d27a31366a4bf1c,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,H.J. Russell & Company,original,256,atl_c3fde163b165bfe8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Jackmont Hospitality,original,257,atl_5ddd52a6c88728b4,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Benton-Georgia LLC,original,258,atl_2aa7ab64800e1c59,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,C.D. Moody Construction,original,259,atl_d0ba2d2eac6f11a8,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Engineering Design Technologies,original,260,atl_b949c4d1452acc29,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Legacy Automotive Group,original,261,atl_3418556f85f1bc34,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Wade Ford,original,262,atl_a432d07a21d9e369,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Mercedes-Benz of Buckhead,original,263,atl_63abca53cf67a7a1,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Jackson Acura,original,264,atl_024112ccbe0781e1,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Black Coffee ATL,original,265,atl_b0cc689137d11499,Same normalized name and address/city
+MERGED_DUPLICATE,Big Peach Running Co.,original,266,atl_ba00069d3b8d47bd,Same normalized name and address/city
+MERGED_DUPLICATE,FACE FOUNDRIÉ,original,267,atl_8219e2d61a75ff4f,Same normalized name and address/city
+KEPT_REPAIRED,DBS Sounds,original,268,atl_790600d71d1fbabc,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Butter.ATL,original,269,atl_dfdcd5ac6f7b2604,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,3 Parks Wine,original,270,atl_137a342d85d93244,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,3 Parks Wine (BeltLine),original,271,atl_0e25d09037505723,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Souk Bō'hēmian,original,272,atl_6c8d0dfee8be5b37,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Village Market,original,273,atl_5b904d0a1aadaf99,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,The Village Retail,original,274,atl_82a96dadd8415ee8,Same normalized name and address/city
+MERGED_DUPLICATE,Bridge Boutique,original,275,atl_fac9d01184c262ad,Same normalized name and address/city
+MERGED_DUPLICATE,Versus ATL,original,276,atl_15355152e9949012,Same normalized name and address/city
+MERGED_DUPLICATE,Atlanta Influences Everything,original,277,atl_2b5414e84dc7442f,Same normalized name and address/city
+MERGED_DUPLICATE,A Ma Maniére,original,278,atl_3c52fb840981f90e,Same normalized name and address/city
+MERGED_DUPLICATE,Westside Creamery,original,279,atl_de57b1064e2c4d00,Same normalized name and address/city
+MERGED_DUPLICATE,Just Add Honey Tea Company,original,280,atl_ff41301ddec7fa47,Same normalized name and address/city
+MERGED_DUPLICATE,Honeysuckle Moon,original,281,atl_81258534caea9006,Same normalized name and address/city
+MERGED_DUPLICATE,Iwi Fresh Garden Day Spa,original,282,atl_49da94b45bb903e0,Same normalized name and address/city
+MERGED_DUPLICATE,Celestial Spa,original,283,atl_a1f5dac647d51103,Same normalized name and address/city
+MERGED_DUPLICATE,FACE FOUNDRIÉ,original,284,atl_8219e2d61a75ff4f,Same normalized name and address/city
+MERGED_DUPLICATE,D'lor Salon & Spa,original,285,atl_5ca48a10eff880dd,Same normalized name and address/city
+MERGED_DUPLICATE,Big Peach Running Co.,original,286,atl_ba00069d3b8d47bd,Same normalized name and address/city
+KEPT_REPAIRED,Portrait Coffee Roasters,original,287,atl_bab81cb82d6df923,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Black Coffee ATL,original,288,atl_b0cc689137d11499,Same normalized name and address/city
+MERGED_DUPLICATE,44th & 3rd Bookseller,original,289,atl_7640bc7610f0f19c,Same normalized name and address/city
+KEPT_REPAIRED,For Keeps,original,290,atl_a54603b06c0e34c5,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,ZuCot Gallery,original,291,atl_c73f6419ada471a1,Same normalized name and address/city
+MERGED_DUPLICATE,Gallery Anderson Smith,original,292,atl_19c5a70d1566aa49,Same normalized name and address/city
+MERGED_DUPLICATE,Black Art In America Gallery,original,293,atl_93668c7e3cc310ec,Same normalized name and address/city
+MERGED_DUPLICATE,Citizens Trust Bank,original,294,atl_9d27a31366a4bf1c,Same normalized name and address/city
+KEPT_REPAIRED,Operation HOPE,original,295,atl_ac3e395f91121730,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Russell Innovation Center for Entrepreneurs,original,296,atl_4fe89ed98bc1baff,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Gathering Spot,original,297,atl_d68fce513e68a660,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Oh! My Nappy Hair Salon,original,298,atl_4b8106f54855a5fd,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Big Bethel A.M.E. Church,original,299,atl_2d2e7d9a952b17aa,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Elizabeth Baptist Church,original,300,atl_0d801fafcd3bfb2f,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Wright Orthodontics,original,301,atl_0c11473c10e4dfa3,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Bronner Bros.,original,302,atl_981a94e829977dd5,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Beehive,original,303,atl_830209d6c071a136,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Nourish Botanica,original,304,atl_64cfd6c5a798ab24,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,The Sober Social,original,305,atl_fa92f387afeb6f2c,Same normalized name and address/city
+KEPT_REPAIRED,Purpose Built Hair Studio,original,306,atl_67b9d169ba9f7a9a,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Peezy Headz,original,307,atl_d39b699dfc210fb7,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Axum Culture,original,308,atl_4c714916cb9c5fff,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,DBSCphloes,original,309,atl_949fba49ed5c90fb,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Kubuni Afrique,original,310,atl_b0452f47890bc27a,Same normalized name and address/city
+KEPT_REPAIRED,Black on the Block,original,311,atl_6d36c92671218149,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,The Village Market,original,312,atl_5b904d0a1aadaf99,Same normalized name and address/city
+KEPT_REPAIRED,Russell Innovation Center,original,313,atl_27151d3e4498ded4,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Atlanta Daily World,original,314,atl_a30d56bb125f09dc,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,The Atlanta Voice,original,315,atl_c0845b48493d2c49,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Rolling Out Magazine,original,316,atl_e595ec51a23d1e45,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,Hot 107.9,original,317,atl_b700c16cb0d543a1,Expanded compact 7-column row to the 11-column schema
+KEPT_REPAIRED,V-103 Radio,original,318,atl_7402f708cd2df0c5,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Citizens Trust Bank,original,319,atl_9d27a31366a4bf1c,Same normalized name and address/city
+MERGED_DUPLICATE,Operation HOPE,original,320,atl_ac3e395f91121730,Same normalized name and address/city
+MERGED_DUPLICATE,H.J. Russell & Company,original,321,atl_c3fde163b165bfe8,Same normalized name and address/city
+MERGED_DUPLICATE,C.D. Moody Construction,original,322,atl_d0ba2d2eac6f11a8,Same normalized name and address/city
+MERGED_DUPLICATE,Engineering Design Technologies,original,323,atl_b949c4d1452acc29,Same normalized name and address/city
+MERGED_DUPLICATE,Black Art In America Gallery,original,324,atl_93668c7e3cc310ec,Same normalized name and address/city
+MERGED_DUPLICATE,Ballethnic Dance Company,original,325,atl_ab25b262e8eb36ef,Same normalized name and address/city
+MERGED_DUPLICATE,APEX Museum,original,326,atl_ba82327140c695b5,Same normalized name and address/city
+MERGED_DUPLICATE,Auburn Avenue Research Library,original,327,atl_4bc7f4d3f79d1324,Same normalized name and address/city
+KEPT_REPAIRED,Feet Retreat & Spa,original,328,atl_79fb68c73ce6a23b,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Cafe Resistance,original,329,atl_018f5d7f7f0bf537,Same normalized name and address/city
+MERGED_DUPLICATE,The Book Cellar,original,330,atl_d16a00fa378272ab,Same normalized name and address/city
+MERGED_DUPLICATE,Wade Group Concierge,original,331,atl_1be64cad40692c8b,Same normalized name and address/city
+KEPT_REPAIRED,Honey Plzzzz,original,332,atl_de3d02620aad30b2,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Big Peach Running Co.,original,333,atl_ba00069d3b8d47bd,Same normalized name and address/city
+MERGED_DUPLICATE,Clutch Bicycle Shop,original,334,atl_b3aec1a70c08b7a7,Same normalized name and address/city
+MERGED_DUPLICATE,Kubuni Afrique,original,335,atl_b0452f47890bc27a,Same normalized name and address/city
+MERGED_DUPLICATE,Gallery 992,original,336,atl_6a8382ad58312a68,Same normalized name and address/city
+MERGED_DUPLICATE,Shrine of the Black Madonna,original,337,atl_30d212918ca3bc92,Same normalized name and address/city
+MERGED_DUPLICATE,Sanktuari of Self,original,338,atl_c7e52bd850e66845,Same normalized name and address/city
+MERGED_DUPLICATE,Healthful Essence,original,339,atl_c4d8c4e272794781,Same normalized name and address/city
+MERGED_DUPLICATE,Atlanta Influences Everything,original,340,atl_2b5414e84dc7442f,Same normalized name and address/city
+MERGED_DUPLICATE,Butter.ATL,original,341,atl_dfdcd5ac6f7b2604,Same normalized name and address/city
+MERGED_DUPLICATE,The Village Market,original,342,atl_5b904d0a1aadaf99,Same normalized name and address/city
+MERGED_DUPLICATE,Russell Innovation Center for Entrepreneurs,original,343,atl_4fe89ed98bc1baff,Same normalized name and address/city
+MERGED_DUPLICATE,Citizens Trust Bank,original,344,atl_9d27a31366a4bf1c,Same normalized name and address/city
+MERGED_DUPLICATE,Operation HOPE,original,345,atl_ac3e395f91121730,Same normalized name and address/city
+MERGED_DUPLICATE,The Gathering Spot,original,346,atl_d68fce513e68a660,Same normalized name and address/city
+MERGED_DUPLICATE,Atlanta Daily World,original,347,atl_a30d56bb125f09dc,Same normalized name and address/city
+MERGED_DUPLICATE,The Atlanta Voice,original,348,atl_c0845b48493d2c49,Same normalized name and address/city
+KEPT_REPAIRED,Hot 107.9 FM,original,349,atl_5593da004d02cdfd,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Bronner Bros.,original,350,atl_981a94e829977dd5,Same normalized name and address/city
+MERGED_DUPLICATE,Black Art In America Gallery,original,351,atl_93668c7e3cc310ec,Same normalized name and address/city
+MERGED_DUPLICATE,APEX Museum,original,352,atl_ba82327140c695b5,Same normalized name and address/city
+KEPT_REPAIRED,Hammonds House Museum,original,353,atl_4edda397e7fc57eb,Expanded compact 7-column row to the 11-column schema
+MERGED_DUPLICATE,Omenala Griot Afrocentric Museum,original,354,atl_4d9731335422b6a2,Same normalized name and address/city
+MERGED_DUPLICATE,Ballethnic Dance Company,original,355,atl_ab25b262e8eb36ef,Same normalized name and address/city
+MERGED_DUPLICATE,ZuCot Gallery,original,356,atl_c73f6419ada471a1,Same normalized name and address/city
+MERGED_DUPLICATE,Auburn Avenue Research Library,original,357,atl_4bc7f4d3f79d1324,Same normalized name and address/city
+KEPT,Howard University,ev_motorist_green_book_landmarks_2026-07-30.csv,2,atl_4c85d5b988fdf32c,
+KEPT,The Howard Theatre,ev_motorist_green_book_landmarks_2026-07-30.csv,3,atl_a45d8b3ffa37187c,
+KEPT,The Lincoln Theatre,ev_motorist_green_book_landmarks_2026-07-30.csv,4,atl_ad5a91415ed90f62,
+KEPT,Ben's Chili Bowl,ev_motorist_green_book_landmarks_2026-07-30.csv,5,atl_9db089fede81bfb8,
+KEPT,Anacostia Neighborhood,ev_motorist_green_book_landmarks_2026-07-30.csv,6,atl_79922330f020f081,
+KEPT,Barry Farm Recreation Center,ev_motorist_green_book_landmarks_2026-07-30.csv,7,atl_4806e4d7a7e994f1,
+KEPT,Fredericksburg Visitor Center,ev_motorist_green_book_landmarks_2026-07-30.csv,8,atl_a52d27335c13e3ad,
+KEPT,Shiloh Baptist Church (New Site),ev_motorist_green_book_landmarks_2026-07-30.csv,9,atl_940cca2f7fdd3a20,
+KEPT,Shiloh Baptist Church (Old Site),ev_motorist_green_book_landmarks_2026-07-30.csv,10,atl_015d0d33334d0b97,
+KEPT,Mount Zion Baptist Church,ev_motorist_green_book_landmarks_2026-07-30.csv,11,atl_28159966c9898f57,
+KEPT,1961 Freedom Rides Bus Depot Site,ev_motorist_green_book_landmarks_2026-07-30.csv,12,atl_35c209020b483ad2,
+KEPT,Lillie Pearl,ev_motorist_green_book_landmarks_2026-07-30.csv,13,atl_8ff03165214fc659,
+KEPT,Jackson Ward,ev_motorist_green_book_landmarks_2026-07-30.csv,14,atl_23e45db3f21e20cd,
+KEPT,Fayetteville State University,ev_motorist_green_book_landmarks_2026-07-30.csv,15,atl_f75058c79964eca9,
+KEPT,Martin Luther King Jr. Memorial Park,ev_motorist_green_book_landmarks_2026-07-30.csv,16,atl_71e162280c04d2f3,
+KEPT,Orange Street School,ev_motorist_green_book_landmarks_2026-07-30.csv,17,atl_a4babf91d966684f,
+KEPT,Charleston Crab House,ev_motorist_green_book_landmarks_2026-07-30.csv,18,atl_6400f6e5c0822cd9,
+KEPT,Waterfront Park Pier,ev_motorist_green_book_landmarks_2026-07-30.csv,19,atl_e1dc230580edede6,
+KEPT,Mother Emanuel AME Church,ev_motorist_green_book_landmarks_2026-07-30.csv,20,atl_69a307d645280626,
+KEPT,Charleston City Market,ev_motorist_green_book_landmarks_2026-07-30.csv,21,atl_1e8cd0cdb149b546,
+KEPT,Eastside Community Development Corporation,ev_motorist_green_book_landmarks_2026-07-30.csv,22,atl_48bfe4d8e161b519,
+KEPT,Plant Riverside District,ev_motorist_green_book_landmarks_2026-07-30.csv,23,atl_0b47712aaef17d75,
+KEPT,Savannah Riverwalk,ev_motorist_green_book_landmarks_2026-07-30.csv,24,atl_8a7e8640c444ff82,
+KEPT,The Weeping Time Historical Marker,ev_motorist_green_book_landmarks_2026-07-30.csv,25,atl_1a6963a5e2e59b37,
+KEPT,Ritz Theatre and Museum,ev_motorist_green_book_landmarks_2026-07-30.csv,26,atl_578ac305433246fd,
+KEPT,Eartha M. M. White Historical Museum,ev_motorist_green_book_landmarks_2026-07-30.csv,27,atl_d130635f189bda25,
+KEPT,InDulgence Southern Bistro,ev_motorist_green_book_landmarks_2026-07-30.csv,28,atl_01c2e3d96f36ec42,
+KEPT,De Real Ting Cafe,ev_motorist_green_book_landmarks_2026-07-30.csv,29,atl_a3600b259a54a64c,
+KEPT,Austin's Soul Food Restaurant,ev_motorist_green_book_landmarks_2026-07-30.csv,30,atl_c101f745393b72bc,
+KEPT,Bay Street Sports Grill,ev_motorist_green_book_landmarks_2026-07-30.csv,31,atl_179fba69971e3146,
+KEPT,Jenkins Quality Barbecue,ev_motorist_green_book_landmarks_2026-07-30.csv,32,atl_8da4e0587beec5aa,
+KEPT,LaVilla Neighborhood,ev_motorist_green_book_landmarks_2026-07-30.csv,33,atl_f579b5561a0c7234,
+KEPT,Miami Gardens,ev_motorist_green_book_landmarks_2026-07-30.csv,34,atl_b5a980385e93c353,
+KEPT,Overtown Neighborhood,ev_motorist_green_book_landmarks_2026-07-30.csv,35,atl_8d2cc8f53ab78fba,
+KEPT,Black Archives Historic Lyric Theater,ev_motorist_green_book_landmarks_2026-07-30.csv,36,atl_533cdbe04191d4cf,
+KEPT,Red Rooster Overtown,ev_motorist_green_book_landmarks_2026-07-30.csv,37,atl_0321f6283a59ed88,
+MERGED_DUPLICATE,Oh! My Nappy Hair Salon,non_restaurants_2026-07-24.csv,2,atl_4b8106f54855a5fd,Same normalized name and address/city
+MERGED_DUPLICATE,Big Bethel A.M.E. Church,non_restaurants_2026-07-24.csv,3,atl_2d2e7d9a952b17aa,Same normalized name and address/city
+MERGED_DUPLICATE,Elizabeth Baptist Church,non_restaurants_2026-07-24.csv,4,atl_0d801fafcd3bfb2f,Same normalized name and address/city
+MERGED_DUPLICATE,Wright Orthodontics,non_restaurants_2026-07-24.csv,5,atl_0c11473c10e4dfa3,Same normalized name and address/city
+MERGED_DUPLICATE,Bronner Bros.,non_restaurants_2026-07-24.csv,6,atl_981a94e829977dd5,Same normalized name and address/city
+MERGED_DUPLICATE,The Beehive,non_restaurants_2026-07-24.csv,7,atl_830209d6c071a136,Same normalized name and address/city
+MERGED_DUPLICATE,Nourish Botanica,non_restaurants_2026-07-24.csv,8,atl_64cfd6c5a798ab24,Same normalized name and address/city
+MERGED_DUPLICATE,The Sober Social,non_restaurants_2026-07-24.csv,9,atl_fa92f387afeb6f2c,Same normalized name and address/city
+MERGED_DUPLICATE,Purpose Built Hair Studio,non_restaurants_2026-07-24.csv,10,atl_67b9d169ba9f7a9a,Same normalized name and address/city
+MERGED_DUPLICATE,Peezy Headz,non_restaurants_2026-07-24.csv,11,atl_d39b699dfc210fb7,Same normalized name and address/city
+MERGED_DUPLICATE,Axum Culture,non_restaurants_2026-07-24.csv,12,atl_4c714916cb9c5fff,Same normalized name and address/city
+MERGED_DUPLICATE,DBSCphloes,non_restaurants_2026-07-24.csv,13,atl_949fba49ed5c90fb,Same normalized name and address/city
+MERGED_DUPLICATE,Kubuni Afrique,non_restaurants_2026-07-24.csv,14,atl_b0452f47890bc27a,Same normalized name and address/city
+MERGED_DUPLICATE,Black on the Block,non_restaurants_2026-07-24.csv,15,atl_6d36c92671218149,Same normalized name and address/city
+MERGED_DUPLICATE,The Village Market,non_restaurants_2026-07-24.csv,16,atl_5b904d0a1aadaf99,Same normalized name and address/city
+MERGED_DUPLICATE,Russell Innovation Center,non_restaurants_2026-07-24.csv,17,atl_27151d3e4498ded4,Same normalized name and address/city
+MERGED_DUPLICATE,Atlanta Daily World,non_restaurants_2026-07-24.csv,18,atl_a30d56bb125f09dc,Same normalized name and address/city
+MERGED_DUPLICATE,The Atlanta Voice,non_restaurants_2026-07-24.csv,19,atl_c0845b48493d2c49,Same normalized name and address/city
+MERGED_DUPLICATE,Rolling Out Magazine,non_restaurants_2026-07-24.csv,20,atl_e595ec51a23d1e45,Same normalized name and address/city
+MERGED_DUPLICATE,Hot 107.9,non_restaurants_2026-07-24.csv,21,atl_b700c16cb0d543a1,Same normalized name and address/city
+MERGED_DUPLICATE,V-103 Radio,non_restaurants_2026-07-24.csv,22,atl_7402f708cd2df0c5,Same normalized name and address/city
+MERGED_DUPLICATE,Citizens Trust Bank,non_restaurants_2026-07-24.csv,23,atl_9d27a31366a4bf1c,Same normalized name and address/city
+MERGED_DUPLICATE,Operation HOPE,non_restaurants_2026-07-24.csv,24,atl_ac3e395f91121730,Same normalized name and address/city
+MERGED_DUPLICATE,H.J. Russell & Company,non_restaurants_2026-07-24.csv,25,atl_c3fde163b165bfe8,Same normalized name and address/city
+MERGED_DUPLICATE,C.D. Moody Construction,non_restaurants_2026-07-24.csv,26,atl_d0ba2d2eac6f11a8,Same normalized name and address/city
+MERGED_DUPLICATE,Engineering Design Technologies,non_restaurants_2026-07-24.csv,27,atl_b949c4d1452acc29,Same normalized name and address/city
+MERGED_DUPLICATE,Black Art In America Gallery,non_restaurants_2026-07-24.csv,28,atl_93668c7e3cc310ec,Same normalized name and address/city
+MERGED_DUPLICATE,Ballethnic Dance Company,non_restaurants_2026-07-24.csv,29,atl_ab25b262e8eb36ef,Same normalized name and address/city
+MERGED_DUPLICATE,APEX Museum,non_restaurants_2026-07-24.csv,30,atl_ba82327140c695b5,Same normalized name and address/city
+MERGED_DUPLICATE,Auburn Avenue Research Library,non_restaurants_2026-07-24.csv,31,atl_4bc7f4d3f79d1324,Same normalized name and address/city
+KEPT,Dooky Chase's Restaurant,notable_black_establishments_2026-07-30.csv,2,atl_8d4dff4f716b5902,
+KEPT,Florida Avenue Grill,notable_black_establishments_2026-07-30.csv,3,atl_387396b2b4e5f022,
+MERGED_DUPLICATE,Ben's Chili Bowl,notable_black_establishments_2026-07-30.csv,4,atl_9db089fede81bfb8,Same normalized name and address/city
+MERGED_DUPLICATE,Paschal's Restaurant,notable_black_establishments_2026-07-30.csv,5,atl_14741166cf50e3c5,Same normalized name and address/city
+KEPT,Sylvia's Restaurant,notable_black_establishments_2026-07-30.csv,6,atl_6ac99a7662bedb15,
+KEPT,The Four Way,notable_black_establishments_2026-07-30.csv,7,atl_0c8f33928fb263cb,
+KEPT,Big Apple Inn,notable_black_establishments_2026-07-30.csv,8,atl_ae4f0403b59070d4,
+KEPT,Busy Bee Cafe,notable_black_establishments_2026-07-30.csv,9,atl_2ebe8c41821fe8bb,
+KEPT,Sweetie Pie's Upper Crust,notable_black_establishments_2026-07-30.csv,10,atl_7ffed40204a7489b,
+KEPT,Wally's Cafe Jazz Club,notable_black_establishments_2026-07-30.csv,11,atl_b07c83a1d59cab6c,
+KEPT,Minton's Playhouse,notable_black_establishments_2026-07-30.csv,12,atl_5baa92df1d2964b5,
+KEPT,Slim Jenkins' Supper Club,notable_black_establishments_2026-07-30.csv,13,atl_983a172aed76d939,
+KEPT,A.G. Gaston Motel,notable_black_establishments_2026-07-30.csv,14,atl_02af3e1fa6acfd50,
+KEPT,Historic Hampton House,notable_black_establishments_2026-07-30.csv,15,atl_8b28ab1784400f1f,
+KEPT,Fort Mose Historic State Park,notable_black_establishments_2026-07-30.csv,16,atl_14ca959c53f509c8,
+KEPT,Greenwood Rising Black Wall Street History Center,notable_black_establishments_2026-07-30.csv,17,atl_73dad234fd452ad3,
+KEPT,Mother Bethel AME Church,notable_black_establishments_2026-07-30.csv,18,atl_1757ee229bace023,
+KEPT,African Meeting House,notable_black_establishments_2026-07-30.csv,19,atl_3aa07c2fd536576b,
+KEPT,Beale Street Historic District,notable_black_establishments_2026-07-30.csv,20,atl_cd703602e8e63e93,
+KEPT,Atlanta University Center,notable_black_establishments_2026-07-30.csv,21,atl_9815a3cdc8a8a20c,
+KEPT,Historic Ebenezer Baptist Church,notable_black_establishments_2026-07-30.csv,22,atl_90d69f180c1261e6,
+KEPT,16th Street Baptist Church,notable_black_establishments_2026-07-30.csv,23,atl_a6d3fa963018d898,
+KEPT,National Civil Rights Museum,notable_black_establishments_2026-07-30.csv,24,atl_ad911a7c70b9855d,
+KEPT,Nicodemus National Historic Site,notable_black_establishments_2026-07-30.csv,25,atl_82b9a2ba5e0d43ca,
+KEPT,Eatonville Historic Community,notable_black_establishments_2026-07-30.csv,26,atl_78477979e1f42572,
+KEPT,Mound Bayou Historic Community,notable_black_establishments_2026-07-30.csv,27,atl_2a21d56f0cf4be9d,
+KEPT,Boley Historic Community,notable_black_establishments_2026-07-30.csv,28,atl_0cb12125ff0ef87c,
+KEPT,Allensworth Historic Community,notable_black_establishments_2026-07-30.csv,29,atl_72d057ddf7261e87,
+KEPT,Weeksville Historic Community,notable_black_establishments_2026-07-30.csv,30,atl_382a33feaeaf4da1,
+KEPT,Rosewood Historic Community,notable_black_establishments_2026-07-30.csv,31,atl_2f343790176d39a7,
+KEPT,Bronzeville Historic District,notable_black_establishments_2026-07-30.csv,32,atl_5f76c74a4315c185,
+KEPT,Sweet Auburn Historic District,notable_black_establishments_2026-07-30.csv,33,atl_8a571c4b46be4f1d,
+KEPT,Overtown Historic District,notable_black_establishments_2026-07-30.csv,34,atl_01b48094955ce4f7,
+KEPT,Hayti Historic District,notable_black_establishments_2026-07-30.csv,35,atl_1ad79f91a4d6cf09,
+KEPT,Central Avenue Historic District,notable_black_establishments_2026-07-30.csv,36,atl_71f2d422ac7d628d,
+KEPT,Zora Neale Hurston National Museum of Fine Arts,notable_black_establishments_2026-07-30.csv,37,atl_1c1aa2d761ba58de,
+KEPT,Mound Bayou Museum of African American Culture and History,notable_black_establishments_2026-07-30.csv,38,atl_ebd2ff54dc8d8311,
+KEPT,Boley Historical Museum,notable_black_establishments_2026-07-30.csv,39,atl_d4547ec23608da53,
+KEPT,Colonel Allensworth State Historic Park,notable_black_establishments_2026-07-30.csv,40,atl_2bb8250013ddf033,
+KEPT,Weeksville Heritage Center,notable_black_establishments_2026-07-30.csv,41,atl_fa285a05d605b78a,
+KEPT,Rosewood Historical Marker,notable_black_establishments_2026-07-30.csv,42,atl_aab213e2c94d313e,
+KEPT,Bronzeville Visitor Information Center,notable_black_establishments_2026-07-30.csv,43,atl_b97b5b322e1f7930,
+KEPT,Sweet Auburn Curb Market,notable_black_establishments_2026-07-30.csv,44,atl_5d603a8d918a5f0d,
+KEPT,Overtown Performing Arts Center,notable_black_establishments_2026-07-30.csv,45,atl_e75392728d13fe0b,
+KEPT,Hayti Heritage Center,notable_black_establishments_2026-07-30.csv,46,atl_5e26dffcce4bbe57,
+KEPT,Central Avenue Jazz Park,notable_black_establishments_2026-07-30.csv,47,atl_ce163fa92ada0465,
+KEPT,Magnolia House,notable_black_establishments_2026-07-30.csv,48,atl_c52ded9f07405b11,
+KEPT,Hotel Theresa,notable_black_establishments_2026-07-30.csv,49,atl_3d9c82cb496bde9d,
+KEPT,Dunbar Hotel,notable_black_establishments_2026-07-30.csv,50,atl_4575f83b2fcee1e1,
+KEPT,StylesVille Barbershop and Beauty Salon,notable_black_establishments_2026-07-30.csv,51,atl_bd93c4c1e77d1f04,
+KEPT,Dean's Beauty Salon and Barber Shop,notable_black_establishments_2026-07-30.csv,52,atl_7f42351900ba6e3f,
+MERGED_DUPLICATE,Howard University,notable_black_establishments_2026-07-30.csv,53,atl_4c85d5b988fdf32c,Same normalized name and address/city
+KEPT,Spelman College,notable_black_establishments_2026-07-30.csv,54,atl_27ef224979fb6572,
+KEPT,Morehouse College,notable_black_establishments_2026-07-30.csv,55,atl_c1d20088815d6417,
+KEPT,Hampton University,notable_black_establishments_2026-07-30.csv,56,atl_0c0917fd5b4b70e5,
+KEPT,Tuskegee University,notable_black_establishments_2026-07-30.csv,57,atl_40b7ce9078dd2367,
+KEPT,Fisk University,notable_black_establishments_2026-07-30.csv,58,atl_1eb09309bd994f62,
+KEPT,Florida A&M University,notable_black_establishments_2026-07-30.csv,59,atl_c21b31fdbd968753,
+KEPT,North Carolina A&T State University,notable_black_establishments_2026-07-30.csv,60,atl_5b0a2ca81da3f89c,
+KEPT,Morgan State University,notable_black_establishments_2026-07-30.csv,61,atl_f22e7670a040ba05,
+KEPT,Xavier University of Louisiana,notable_black_establishments_2026-07-30.csv,62,atl_5a8834f91e576853,
+KEPT,Grambling State University,notable_black_establishments_2026-07-30.csv,63,atl_210ddf5b1345ba9b,
+KEPT,Southern University and A&M College,notable_black_establishments_2026-07-30.csv,64,atl_212fb5366fbb5380,
+KEPT,Jackson State University,notable_black_establishments_2026-07-30.csv,65,atl_da3e114a58deca44,
+KEPT,Clark Atlanta University,notable_black_establishments_2026-07-30.csv,66,atl_560e69b4d98ff439,
+KEPT,Bethune-Cookman University,notable_black_establishments_2026-07-30.csv,67,atl_626a58b6fc8ae0f1,
+KEPT,Dillard University,notable_black_establishments_2026-07-30.csv,68,atl_2a5c3bd3d44c44ab,
+KEPT,Tennessee State University,notable_black_establishments_2026-07-30.csv,69,atl_c1b7e431bdf8ee5a,
+KEPT,Virginia Union University,notable_black_establishments_2026-07-30.csv,70,atl_94d4defd7d50c719,
+KEPT,Wilberforce University,notable_black_establishments_2026-07-30.csv,71,atl_efb8e9dd54965eb7,
+KEPT,Cheyney University of Pennsylvania,notable_black_establishments_2026-07-30.csv,72,atl_c59ba1a3f6ffa30c,
+KEPT,Lincoln University,notable_black_establishments_2026-07-30.csv,73,atl_163954999053c4fb,
+KEPT,Meharry Medical College,notable_black_establishments_2026-07-30.csv,74,atl_f967001f7d0277d4,
+KEPT,Shaw University,notable_black_establishments_2026-07-30.csv,75,atl_20514a2492e9d0f7,
+KEPT,Texas Southern University,notable_black_establishments_2026-07-30.csv,76,atl_2c2ad6015ad8e5e2,
+KEPT,Prairie View A&M University,notable_black_establishments_2026-07-30.csv,77,atl_489aeb3625e4849e,
+KEPT,National Museum of African American History and Culture,notable_black_establishments_2026-07-30.csv,78,atl_138b50ec11294d43,
+KEPT,Apollo Theater,notable_black_establishments_2026-07-30.csv,79,atl_7ea0dafea8b9e3c9,
+KEPT,International African American Museum,notable_black_establishments_2026-07-30.csv,80,atl_3e824715bfb1cfe1,
+KEPT,Charles H. Wright Museum of African American History,notable_black_establishments_2026-07-30.csv,81,atl_cea5af38863349d7,
+KEPT,DuSable Black History Museum and Education Center,notable_black_establishments_2026-07-30.csv,82,atl_b9497954c09b629b,
+KEPT,Reginald F. Lewis Museum,notable_black_establishments_2026-07-30.csv,83,atl_fe289ff6eaddb42e,
+MERGED_DUPLICATE,APEX Museum,notable_black_establishments_2026-07-30.csv,84,atl_ba82327140c695b5,Same normalized name and address/city
+KEPT,California African American Museum,notable_black_establishments_2026-07-30.csv,85,atl_c70d727cdb266d1c,

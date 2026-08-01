@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function owns(uid) { return signedIn() && request.auth.uid == uid; }
+    match /recommendation/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.submittedBy == request.auth.uid && request.resource.data.status == 'pending' && request.resource.data.businessName is string && request.resource.data.cityKey is string;
+      allow update, delete: if false;
+    }
+    match /reviews/{businessId}/userReviews/{reviewId} { allow read: if signedIn(); allow create, update, delete: if signedIn() && request.resource.data.userId == request.auth.uid; }
+    match /route_planner/{uid}/trips/{tripId} { allow read, write: if owns(uid); }
+    match /users/{uid}/{document=**} { allow read, write: if owns(uid); }
+    match /businesses/{businessId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

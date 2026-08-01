@@ -1,0 +1,357 @@
+name,address,city,state,zip,category,website,ownership_status,verification_source,latitude,longitude
+The Busy Bee Cafe,"810 M.L.K. Jr Dr SW",Atlanta,GA,30314,Restaurant,,Verified,"The Infatuation / Discover Atlanta",,
+Portrait Coffee,"1065 Ralph David Abernathy Blvd SW #A",Atlanta,GA,30310,Coffee Shop,,Verified,"Business / Discover Atlanta",,
+Village Books,"213 Mitchell St SW",Atlanta,GA,30303,Bookstore,,Verified,"Business",,
+Irie Mon Cafe,"1800 Peachtree St NE #101",Atlanta,GA,30309,Restaurant,,Verified,"The Infatuation",,
+Afröcafé West End,"576 Lee St SW Suite 100",Atlanta,GA,30310,Coffee Shop,,Verified,"Business",,
+44th & 3rd Bookseller,"451 Lee St SW Unit B",Atlanta,GA,30310,Bookstore,,Verified,"Business",,
+Soul Vegetarian No. 2,"652 N Highland Ave NE",Atlanta,GA,30306,Vegan Restaurant,,Verified,"Business / Atlanta guides",,
+COFFEE WAS BLACK,"364 Auburn Ave NE STE 2",Atlanta,GA,30312,Coffee Shop,,Verified,"Business",,
+J.W. Honey's Brunch & Juice Bar,"880 M.L.K. Jr Dr SW",Atlanta,GA,30314,Brunch,,Verified,"Business",,
+Urban Grind,"962 Marietta St NW",Atlanta,GA,30318,Coffee Shop,,Verified,"Business",,
+For Keeps Bookstore,"171 Auburn Ave NE",Atlanta,GA,30303,Bookstore,,Verified,"Business",,
+Auntie Vee's Kitchen,"209 Edgewood Ave SE",Atlanta,GA,30303,Restaurant,,Verified,"The Infatuation",,
+The Black Coffee Company,"830 Westview Dr SW",Atlanta,GA,30314,Coffee Shop,,Verified,"Business",,
+Onyx Bookstore Cafe,"970 Jefferson St NW",Atlanta,GA,30318,Bookstore,,Verified,"Business",,
+Cafe Kulture,"43 Jesse Hill Jr Dr NE",Atlanta,GA,30303,Vegan Restaurant,,Verified,"Business",,
+Black Coffee Atlanta,"1800 Jonesboro Rd SE Suite C",Atlanta,GA,30315,Coffee Shop,,Verified,"Business",,
+A Small Place Bookshop,"40 Franklin St Suite 500",Avondale Estates,GA,30002,Bookstore,,Verified,"Business",,
+Sistahritas,"1066 Fayetteville Rd SE",Atlanta,GA,30316,Restaurant,,Verified,"Business",,
+Black Coffee ATL,"1246 Allene Ave SW",Atlanta,GA,30310,Coffee Shop,,Verified,"Business",,
+Atlanta Breakfast Club,"249 Ivan Allen Jr Blvd NW",Atlanta,GA,30313,Breakfast,,Verified,"The Infatuation",,
+Mary Mac's Tea Room,"224 Ponce de Leon Ave NE",Atlanta,GA,30308,Southern Restaurant,,Verified,"The Infatuation (Black-owned since 2020)",,
+Rahim's Seafood,"4485 Campbellton Rd SW Suite A",Atlanta,GA,30331,Seafood,,Verified,"The Infatuation",,
+Tom, Dick & Hank,"191 Ralph David Abernathy Blvd SW",Atlanta,GA,30312,BBQ,,Verified,"The Infatuation",,
+Atlantucky Brewing,"170 Northside Dr SW",Atlanta,GA,30313,Brewery,,Verified,"The Infatuation",,
+V12 Restaurant,"610 Spring St NW",Atlanta,GA,30308,Restaurant,,Verified,"The Infatuation",,
+The James Room,"661 Auburn Ave NE Suite 280",Atlanta,GA,30312,Cafe/Bar,,Verified,"The Infatuation",,
+J'ouvert Caribbean Kitchen,"558 Main St NE",Atlanta,GA,30324,Caribbean,,Verified,"The Infatuation",,
+Jerks Caribbean Grill,"705 Town Blvd NE",Brookhaven,GA,30319,Caribbean,,Verified,"The Infatuation",,
+JD's Summerhill Variety Deli,"559 Martin St SE",Atlanta,GA,30312,Caribbean,,Verified,"The Infatuation",,
+Miss Conduck,"357 Edgewood Ave SE",Atlanta,GA,30312,Caribbean,,Verified,"The Infatuation",,
+Annie Laura's Kitchen,"6814 GA-85",Riverdale,GA,30274,Soul Food,,Verified,"The Infatuation",,
+A1 Soul Food,"2636 Martin Luther King Jr Dr SW Ste 10",Atlanta,GA,30311,Soul Food,,Verified,"The Infatuation",,
+Soulbox Soul Food,"1017 Fair St SW",Atlanta,GA,30314,Soul Food,,Verified,"The Infatuation",,
+The Standard Kitchen,"5829 Campbellton Rd SW",South Fulton,GA,30331,Soul Food,,Verified,"The Infatuation",,
+This Is It Southern Kitchen,"3523 Camp Creek Pkwy",Atlanta,GA,30331,Soul Food,,Verified,"The Infatuation",,
+Beautiful Restaurant,"2260 Cascade Rd SW",Atlanta,GA,30311,Restaurant,,Verified,"ALA Directory",,
+Cafe Circa,"464 Edgewood Ave SE",Atlanta,GA,30312,Restaurant,,Verified,"ALA Directory",,
+Boogalou Restaurant,"239 Ponce de Leon Ave NE",Atlanta,GA,30308,Restaurant,,Verified,"ALA Directory",,
+The BQE Restaurant,"262 Edgewood Ave SE",Atlanta,GA,30303,Restaurant,,Verified,"ALA Directory",,
+Chanterelles,"646 Evans St SW",Atlanta,GA,30310,Restaurant,,Verified,"ALA Directory",,
+D'Juan's Bistro,"3300 Cobb Pkwy SE Ste 104",Atlanta,GA,30339,Restaurant,,Verified,"Atlanta Eats",,
+Gocha's Breakfast Bar,"3695 Cascade Rd",Atlanta,GA,30331,Breakfast,,Verified,"Atlanta Eats",,
+404 Coffee,"847 McDaniel St SW",Atlanta,GA,30310,Coffee Shop,Likely Black-owned
+Brooklyn Tea,"329 Nelson St SW",Atlanta,GA,30313,Tea Shop,Likely Black-owned
+Kupcakerie,"2781 Main St",East Point,GA,30344,Bakery,Verified
+Sweet Red Peach,"1020 White St SW",Atlanta,GA,30310,Dessert Shop,Likely Black-owned
+Tassili's Raw Reality Cafe,"1059 Ralph David Abernathy Blvd",Atlanta,GA,30310,Vegan Restaurant,Likely Black-owned
+Paschal's Restaurant,"180 Northside Dr SW",Atlanta,GA,30313,Soul Food,Historic Black-owned
+Hippin' Hops Brewery,"1308 Glenwood Ave SE",Atlanta,GA,30316,Brewery,Likely Black-owned
+Breakfast At Barney's,"349 Decatur St SE",Atlanta,GA,30312,Brunch,Verified
+Bomb Biscuit,"668 N Highland Ave NE",Atlanta,GA,30306,Breakfast,Likely Black-owned
+Twisted Soul Cookhouse & Pours,"1133 Huff Rd NW Suite D",Atlanta,GA,30318,Restaurant,Verified
+Desta Ethiopian Kitchen,"2566 Briarcliff Rd NE Suite 101",Atlanta,GA,30329,Ethiopian Restaurant,Likely Black-owned
+404 Social,"485 Edgewood Ave SE",Atlanta,GA,30312,Lounge,Likely Black-owned
+Toast on Lenox,"2770 Lenox Rd NE",Atlanta,GA,30324,Brunch,Likely Black-owned
+Breakfast Boys,"3387 Main St",College Park,GA,30337,Breakfast,Likely Black-owned
+Pit Boss BBQ,"939 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,BBQ,Likely Black-owned
+Oreatha's at The Point,"2287 Cascade Rd SW",Atlanta,GA,30311,Southern Restaurant,Likely Black-owned
+Oreatha's Coffee,"2287 Cascade Rd SW",Atlanta,GA,30311,Coffee Shop,Likely Black-owned
+Southern National,"664 North Highland Ave NE",Atlanta,GA,30306,Southern,Likely Black-owned
+Auburn Angel,"415 Edgewood Ave SE",Atlanta,GA,30312,Fine Dining,Likely Black-owned
+Oreatha's Restaurant,"2287 Cascade Rd SW",Atlanta,GA,30311,Restaurant,Likely Black-owned
+JD's Summerhill Variety Deli,"559 Martin St SE",Atlanta,GA,30312,Deli,Likely Black-owned
+Miss Icey's Kitchen,"2418 Sylvan Rd",East Point,GA,30344,Caribbean,Likely Black-owned
+Bomb Biscuits Co.,"668 N Highland Ave NE",Atlanta,GA,30306,Bakery,Likely Black-owned
+Buttersweet Bakery,"625 N Central Ave",Hapeville,GA,30354,Bakery,Likely Black-owned
+Thomas Bakery,"4051 Covington Hwy",Decatur,GA,30032,Caribbean Bakery,Likely Black-owned
+Cakes By Keon,"2237 Candler Rd",Decatur,GA,30032,Bakery,Likely Black-owned
+Jerk Vybes,"4514 Washington Rd",Atlanta,GA,30349,Jamaican,Likely Black-owned
+Consume and Confess,"454 Irwin St NE Suite 204",Atlanta,GA,30312,Bakery,Likely Black-owned
+Brave + Kind Bookshop,"722 W College Ave",Decatur,GA,30030,Bookstore,Verified
+Onyx Bookstore Cafe,"970 Jefferson St NW",Atlanta,GA,30318,Bookstore,Likely Black-owned
+Cafe Bartique,"2315 Cascade Rd SW",Atlanta,GA,30311,Coffee Shop,Verified
+404 Coffee,"847 McDaniel St SW",Atlanta,GA,30310,Coffee Shop,Verified
+Brooklyn Tea,"329 Nelson St SW",Atlanta,GA,30313,Tea House / Cafe,Verified
+Kupcakerie,"2781 Main St",East Point,GA,30344,Bakery,Verified
+Sweet Red Peach,"1020 White St SW",Atlanta,GA,30310,Bakery,Likely Black-owned
+Tassili's Raw Reality Cafe,"1059 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Vegan Restaurant,Verified
+Paschal's,"180 Northside Dr SW",Atlanta,GA,30313,Soul Food,Historic Black-owned
+Hippin' Hops Brewery,"1308 Glenwood Ave SE",Atlanta,GA,30316,Brewery,Verified
+Breakfast At Barney's,"349 Decatur St SE",Atlanta,GA,30312,Brunch,Verified
+Bomb Biscuit,"668 N Highland Ave NE",Atlanta,GA,30306,Breakfast/Bakery,Verified
+Twisted Soul Cookhouse & Pours,"1133 Huff Rd NW Suite D",Atlanta,GA,30318,Southern Restaurant,Verified
+Desta Ethiopian Kitchen,"2566 Briarcliff Rd NE",Atlanta,GA,30329,Ethiopian Restaurant,Likely Black-owned
+Toast on Lenox,"2770 Lenox Rd NE",Atlanta,GA,30324,Brunch,Likely Black-owned
+Breakfast Boys,"3387 Main St",College Park,GA,30337,Breakfast,Verified
+Pit Boss BBQ,"939 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,BBQ,Verified
+Oreatha's at The Point,"2287 Cascade Rd SW",Atlanta,GA,30311,Southern Restaurant,Likely Black-owned
+Southern National,"664 North Highland Ave NE",Atlanta,GA,30306,Southern,Verified
+Auburn Angel,"415 Edgewood Ave SE",Atlanta,GA,30312,Fine Dining,Likely Black-owned
+Miss Icey's Kitchen,"2418 Sylvan Rd",East Point,GA,30344,Caribbean,Likely Black-owned
+Buttersweet Bakery,"625 N Central Ave",Hapeville,GA,30354,Bakery,Verified
+Thomas Bakery,"4051 Covington Hwy",Decatur,GA,30032,Caribbean Bakery,Verified
+Cakes By Keon,"2237 Candler Rd",Decatur,GA,30032,Bakery,Verified
+Cakes & Treats of Atlanta,"3000 Campbellton Rd SW",Atlanta,GA,30311,Bakery,Likely Black-owned
+Consume and Confess,"454 Irwin St NE Suite 204",Atlanta,GA,30312,Bakery/Catering,Verified
+Urban Grind,"962 Marietta St NW",Atlanta,GA,30318,Coffee Shop,Verified
+The Black Coffee Company (Morehouse),"830 Westview Dr SW",Atlanta,GA,30314,Coffee Shop,Verified
+COFFEE WAS BLACK,"364 Auburn Ave NE Suite 2",Atlanta,GA,30312,Coffee Shop,Verified
+Village Books,"213 Mitchell St SW",Atlanta,GA,30303,Bookstore,Verified
+For Keeps Books,"171 Auburn Ave NE",Atlanta,GA,30303,Bookstore,Verified
+Brave + Kind Bookshop,"722 W College Ave",Decatur,GA,30030,Bookstore,Verified
+Q-Time Restaurant,"1120 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Soul Food,Verified
+Southern National,"72 Georgia Ave SE",Atlanta,GA,30312,Southern Restaurant,Verified
+Milk & Honey Restaurant,"5495 Old National Hwy",College Park,GA,30349,Brunch,Likely Black-owned
+The Real Milk & Honey,"1170 Howell Mill Rd NW",Atlanta,GA,30318,Brunch,Likely Black-owned
+Slutty Vegan ATL (Edgewood),"476 Edgewood Ave SE",Atlanta,GA,30312,Vegan,Verified
+Slutty Vegan ATL (Jonesboro Rd),"1542 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Vegan,Verified
+The Beautiful Restaurant,"2260 Cascade Rd SW",Atlanta,GA,30311,Soul Food,Verified
+Virgil's Gullah Kitchen & Bar,"3721 Main St",College Park,GA,30337,Gullah/Southern,Verified
+Rock Steady ATL,"907 Marietta St NW",Atlanta,GA,30318,Caribbean,Likely Black-owned
+Spice House,"2591 Piedmont Rd NE",Atlanta,GA,30324,Lounge/Restaurant,Likely Black-owned
+Fin & Feathers,"345 Edgewood Ave SE",Atlanta,GA,30312,Seafood,Likely Black-owned
+Negril ATL,"999 Brady Ave NW",Atlanta,GA,30318,Jamaican,Likely Black-owned
+The Breakfast Bar,"349 Decatur St SE",Atlanta,GA,30312,Breakfast,Likely Black-owned
+Escobar Restaurant & Tapas,"327 Peters St SW",Atlanta,GA,30313,Restaurant,Likely Black-owned
+Suite Food Lounge,"375 Luckie St NW",Atlanta,GA,30313,Lounge,Likely Black-owned
+Harold's Chicken & Ice Bar,"177 Peters St SW",Atlanta,GA,30313,Restaurant,Likely Black-owned
+Fellaship ATL,"110 Centennial Olympic Park Dr NW",Atlanta,GA,30313,Restaurant/Lounge,Likely Black-owned
+Just Loaf'n,"660 Irwin St NE",Atlanta,GA,30312,Bakery,Verified
+The Sober Social,"52 Decatur St SE",Atlanta,GA,30303,Cafe,Likely Black-owned
+Chef Rob's Caribbean Cafe,"5920 Roswell Rd",Sandy Springs,GA,30328,Caribbean,Verified
+Caribbean Chicken & Fish,"1115 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Caribbean,Likely Black-owned
+West End Coffee Company,"980 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Coffee Shop,Likely Black-owned
+Mangos Caribbean Restaurant,"180 Auburn Ave NE",Atlanta,GA,30303,Caribbean,Likely Black-owned
+Gocha's Tapas Bar,"3695 Cascade Rd",Atlanta,GA,30331,Restaurant,Verified
+The Busy Bee West,"810 Martin Luther King Jr Dr SW",Atlanta,GA,30314,Soul Food,Verified
+Taste of Tropical,"2036 Sylvan Rd SW",Atlanta,GA,30310,Caribbean,Likely Black-owned
+Old Lady Gang Camp Creek,"3675 Marketplace Blvd",East Point,GA,30344,Southern,Verified
+Old Lady Gang Castleberry,"177 Peters St SW",Atlanta,GA,30313,Southern,Verified
+Old Lady Gang Midtown,"1540 Piedmont Ave NE",Atlanta,GA,30324,Southern,Verified
+Puff & Petals,"553 Amsterdam Ave NE",Atlanta,GA,30306,Brunch,Likely Black-owned
+Parlay Savory Saloon,"350 Peters St SW",Atlanta,GA,30313,Restaurant,Likely Black-owned
+Dat Fire Jerk Chicken,"2637 Main St",East Point,GA,30344,Jamaican,Likely Black-owned
+Jamrock Restaurant,"3815 Main St",College Park,GA,30337,Jamaican,Likely Black-owned
+Caribbean Fiesta,"17 Andrew Young International Blvd NE",Atlanta,GA,30303,Caribbean,Likely Black-owned
+Chef Kulture,"42 Georgia Ave SE",Atlanta,GA,30312,Restaurant,Likely Black-owned
+Ms. Icey's Kitchen,"2418 Sylvan Rd",East Point,GA,30344,Caribbean,Likely Black-owned
+Phoenix & Dragon Tea House,"5531 Chamblee Dunwoody Rd",Dunwoody,GA,30338,Tea House,Likely Black-owned
+Just Add Honey Tea Company,"56 E Andrews Dr NW",Atlanta,GA,30305,Tea Shop,Verified
+Tastee Spoon,"6035 Old National Hwy",College Park,GA,30349,Soul Food,Likely Black-owned
+D Cafe and Catering,"752 Moreland Ave SE",Atlanta,GA,30316,Cafe,Likely Black-owned
+44th & 3rd Bookseller,"451 Lee St SW Unit B",Atlanta,GA,30310,Bookstore,Verified
+Village Books,"213 Mitchell St SW",Atlanta,GA,30303,Bookstore,Verified
+For Keeps Bookstore,"171 Auburn Ave NE",Atlanta,GA,30303,Bookstore,Verified
+Brave + Kind Bookshop,"722 W College Ave",Decatur,GA,30030,Bookstore,Verified
+Onyx Bookstore Cafe,"970 Jefferson St NW",Atlanta,GA,30318,Bookstore,Likely Black-owned
+Tropical Strandz Salon,"1210 Fowler St NW Suite N",Atlanta,GA,30318,Hair Salon,Likely Black-owned
+Swella Braid Bar,"480 John Wesley Dobbs Ave NE #130",Atlanta,GA,30312,Braiding Salon,Likely Black-owned
+The Beauty Regimen Salon,"1000 Northside Dr NW Ste 505",Atlanta,GA,30318,Hair Salon,Likely Black-owned
+Rootsei Natural Hair Salon & Spa,"4715 S Atlanta Rd SE",Atlanta,GA,30339,Natural Hair Salon,Likely Black-owned
+Taylor2u Kutz,"320 Sunset Ave NW",Atlanta,GA,30314,Barbershop,Likely Black-owned
+Yo Benny Cutz,"1253 Caroline St NE Suite E110",Atlanta,GA,30307,Barbershop,Likely Black-owned
+KING GHOST Private Barber,"1000 Northside Dr NW Suite 504",Atlanta,GA,30318,Barbershop,Likely Black-owned
+R'House Fitness,"886 Huff Rd NW",Atlanta,GA,30318,Gym,Verified
+Custom Core Fitness,"1630 DeKalb Ave NE",Atlanta,GA,30307,Fitness Studio,Verified
+FXS Body Factory,"2011 Bolton Rd NW #107",Atlanta,GA,30318,Fitness Studio,Likely Black-owned
+Gauge Fitness,"665 North Ave NE",Atlanta,GA,30308,Outdoor Fitness,Verified
+JTM Fitness,"3365 W Hospital Ave",Atlanta,GA,30341,Personal Training Gym,Verified
+Gallery Anderson Smith,"1401 Peachtree St NE Suite A200",Atlanta,GA,30309,Art Gallery,Verified
+Black Art In America Gallery,"1802 Connally Dr",East Point,GA,30344,Art Gallery,Verified
+African Diaspora Art Museum of Atlanta,"352 University Ave SW",Atlanta,GA,30310,Museum,Verified
+Stuff We Wanna Say,"417 Moreland Ave NE",Atlanta,GA,30307,Fashion Boutique,Likely Black-owned
+Repeat Atlanta,"1380 Atlantic Dr NW Suite 14170",Atlanta,GA,30363,Streetwear Boutique,Likely Black-owned
+Big Peach Running Co.,"Multiple Locations",Atlanta,GA,,Running Store,Verified
+Celestial Spa,"2930 Cascade Rd",Atlanta,GA,30311,Spa,Verified
+D'lor Salon & Spa,"290 Hilderbrand Dr",Atlanta,GA,30328,Salon & Spa,Verified
+FACE FOUNDRIÉ,"1055 Howell Mill Rd",Atlanta,GA,30318,Skin Care Spa,Verified
+Swem School,"114 E Ponce de Leon Ave",Decatur,GA,30030,Swim School,Verified
+Lofinda Luxury Candles,"3376 Peachtree Rd NE",Atlanta,GA,30326,Home Goods,Likely Black-owned
+Space Queen,"1404 McLendon Ave NE",Atlanta,GA,30307,Vintage Boutique,Likely Black-owned
+Hot 107.9 (WHTA),"101 Marietta St NW",Atlanta,GA,30303,Radio Station,Verified
+Pressed Salon,"950 West Marietta St NW",Atlanta,GA,30318,Hair Salon,Verified
+King James Barbershop,"West End",Atlanta,GA,30310,Barbershop,Verified
+Nubiance Salon & Spa,"3500 Peachtree Rd NE",Atlanta,GA,30326,Salon & Spa,Verified
+Tropical Strandz Salon,"1210 Fowler St NW Suite N",Atlanta,GA,30318,Hair Salon,Verified
+Swella Braid Bar,"480 John Wesley Dobbs Ave NE #130",Atlanta,GA,30312,Braiding Salon,Verified
+The Beauty Regimen Salon,"1000 Northside Dr NW Ste 505",Atlanta,GA,30318,Hair Salon,Verified
+Rootsei Natural Hair Salon & Spa,"4715 S Atlanta Rd SE",Atlanta,GA,30339,Natural Hair Salon,Verified
+Taylor2u Kutz,"320 Sunset Ave NW",Atlanta,GA,30314,Barbershop,Verified
+Yo Benny Cutz,"1253 Caroline St NE Suite E110",Atlanta,GA,30307,Barbershop,Verified
+KING GHOST Private Barber,"1000 Northside Dr NW Suite 504",Atlanta,GA,30318,Barbershop,Verified
+Gymnetics Fitness,"3220 Butner Rd #260",Atlanta,GA,30331,Gym,Verified
+R'House Fitness,"886 Huff Rd NW",Atlanta,GA,30318,Gym,Verified
+Custom Core Fitness,"1630 DeKalb Ave NE",Atlanta,GA,30307,Fitness Studio,Verified
+FXS Body Factory,"2011 Bolton Rd NW #107",Atlanta,GA,30318,Fitness Studio,Likely Black-owned
+Black Art In America Gallery,"1802 Connally Dr",East Point,GA,30344,Art Gallery,Verified
+Gallery Anderson Smith,"120 Walker St SW",Atlanta,GA,30313,Art Gallery,Verified
+African Diaspora Art Museum of Atlanta,"352 University Ave SW",Atlanta,GA,30310,Museum,Verified
+Omenala Griot Afrocentric Museum,"337 Dargan Pl SW",Atlanta,GA,30310,Museum,Verified
+APEX Museum,"135 Auburn Ave NE",Atlanta,GA,30303,Museum,Verified
+Spelman College Museum of Fine Art,"440 Westview Dr SW",Atlanta,GA,30314,Art Museum,Verified
+Stuff We Wanna Say,"417 Moreland Ave NE",Atlanta,GA,30307,Fashion Boutique,Verified
+Repeat Atlanta,"1380 Atlantic Dr NW Suite 14170",Atlanta,GA,30363,Streetwear Boutique,Verified
+Oberon Asscher,"238 Auburn Ave NE",Atlanta,GA,30303,Streetwear Boutique,Likely Black-owned
+Big Peach Running Co.,"Multiple Atlanta Locations",Atlanta,GA,,Running Store,Verified
+Celestial Spa,"2930 Cascade Rd",Atlanta,GA,30311,Spa,Verified
+FACE FOUNDRIÉ,"1055 Howell Mill Rd",Atlanta,GA,30318,Skin Care Spa,Verified
+D'lor Salon & Spa,"290 Hilderbrand Dr",Atlanta,GA,30328,Spa,Verified
+Hot 107.9 (WHTA),"101 Marietta St NW",Atlanta,GA,30303,Media,Verified
+Auburn Avenue Research Library,"101 Auburn Ave NE",Atlanta,GA,30303,Library & Cultural Center,Community Institution
+National Black Arts Festival,"Atlanta",Atlanta,GA,,Arts Organization,Community Institution
+640 West Community Cafe,"640 Evans St SW",Atlanta,GA,30310,Cafe,Verified
+Afrocentric Network,"1442 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Media & Retail,Verified
+All About Hair Salon,"956 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Hair Salon,Likely Black-owned
+Area West Realty,"West End",Atlanta,GA,30310,Real Estate,Likely Black-owned
+Bakari's Pizza & Kava Lounge,"West End",Atlanta,GA,30310,Restaurant & Lounge,Likely Black-owned
+Bobby Dolls,"West End",Atlanta,GA,30310,Fashion Boutique,Likely Black-owned
+Caribbean Delights,"West End",Atlanta,GA,30310,Caribbean Restaurant,Likely Black-owned
+Clutch Bicycle Shop,"404 Murphy Ave SW",Atlanta,GA,30310,Bicycle Shop,Likely Black-owned
+D Cafe,"West End",Atlanta,GA,30310,Cafe,Verified
+Dendera Cosmetics,"West End",Atlanta,GA,30310,Beauty Supply,Likely Black-owned
+Exotic Pink Fox,"West End",Atlanta,GA,30310,Boutique,Likely Black-owned
+Gallery 992,"992 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Art Gallery,Verified
+Healthful Essence,"West End",Atlanta,GA,30310,Health & Wellness,Likely Black-owned
+Honey Kouture,"West End",Atlanta,GA,30310,Fashion,Likely Black-owned
+IWA Lifestyle,"West End",Atlanta,GA,30310,Lifestyle Store,Likely Black-owned
+Kubuni Afrique,"West End",Atlanta,GA,30310,African Gifts & Decor,Verified
+LA's Creationz,"West End",Atlanta,GA,30310,Gifts & Crafts,Likely Black-owned
+Lea's Boutique,"West End",Atlanta,GA,30310,Boutique,Likely Black-owned
+Living Life Home Care,"West End",Atlanta,GA,30310,Home Health,Verified
+Mini Flea Market,"West End",Atlanta,GA,30310,Retail Market,Likely Black-owned
+My Potato Factory,"West End",Atlanta,GA,30310,Restaurant,Likely Black-owned
+Photo Restoration,"West End",Atlanta,GA,30310,Photography Services,Likely Black-owned
+Platinum Salon Suites,"West End",Atlanta,GA,30310,Salon Suites,Verified
+Precision Auto,"West End",Atlanta,GA,30310,Auto Repair,Likely Black-owned
+Rental One Source Affiliates,"West End",Atlanta,GA,30310,Property Services,Likely Black-owned
+Royal Crown,"West End",Atlanta,GA,30310,Restaurant,Likely Black-owned
+Sanktuari of Self,"West End",Atlanta,GA,30310,Wellness Center,Verified
+Shrine of the Black Madonna,"946 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Cultural Center & Bookstore,Verified
+Wade Group Concierge,"Atlanta",Atlanta,GA,,Business Services,Verified
+Black Art in America,"1802 Connally Dr",East Point,GA,30344,Arts Organization,Verified
+Ballethnic Dance Company,"2587 Cheney St",East Point,GA,30344,Dance Company,Verified
+Feet Retreat Spa,"Atlanta",Atlanta,GA,,Spa,Verified
+Cafe Resistance,"Atlanta",Atlanta,GA,,Cafe,Verified
+The Book Cellar,"Atlanta",Atlanta,GA,,Bookstore,Verified
+Atlanta Influences Everything,Online,Atlanta,GA,,Apparel & Media,Verified
+A Ma Maniére,"969 Marietta St NW",Atlanta,GA,30318,Streetwear Boutique,Verified
+Pressed ATL,"296 14th St NW",Atlanta,GA,30318,Fashion Boutique,Verified
+Souk Bō'hēmian + Nō•mad,"675 Ponce De Leon Ave NE",Atlanta,GA,30308,Lifestyle Boutique,Verified
+TAGS Boutique,"230 Hammond Dr",Sandy Springs,GA,30328,Fashion Boutique,Verified
+Versus ATL,"323 Nelson St SW",Atlanta,GA,30313,Sneaker & Vintage Shop,Verified
+The Village at PCM,"675 Ponce De Leon Ave NE Suite 225",Atlanta,GA,30308,Marketplace,Verified
+The Village Retail,"675 Ponce De Leon Ave NE Suite 225",Atlanta,GA,30308,Retail Marketplace,Verified
+ZuCot Gallery,"100 Centennial Olympic Park Dr",Atlanta,GA,30313,Art Gallery,Verified
+Bridge Boutique,"675 Ponce De Leon Ave NE Unit N220",Atlanta,GA,30308,Fashion Boutique,Verified
+Westside Creamery,"880 Glenwood Ave SE",Atlanta,GA,30316,Ice Cream Shop,Verified
+Just Add Honey Tea Company,"770 Glenwood Ave SE",Atlanta,GA,30316,Tea House,Verified
+Iwi Fresh Garden Day Spa,"1800 Jonesboro Rd SE",Atlanta,GA,30315,Day Spa,Verified
+Honeysuckle Moon,"1099 Boulevard SE",Atlanta,GA,30312,Natural Skincare,Verified
+Respire Massage & Spa,Mobile Service,Atlanta,GA,,Massage & Spa,Verified
+OMGBooth,Online,Atlanta,GA,,Photography & Events,Verified
+That's a Wrap,Online,Atlanta,GA,,Gift Services,Verified
+Citizens Trust Bank,"75 Piedmont Ave NE",Atlanta,GA,30303,Bank,Historic Black-owned
+H.J. Russell & Company,"191 Peachtree St NE",Atlanta,GA,30303,Construction & Development,Historic Black-owned
+Jackmont Hospitality,"100 Galleria Pkwy SE",Atlanta,GA,30339,Hospitality Company,Verified
+Benton-Georgia LLC,Atlanta,Atlanta,GA,,Construction,Verified
+C.D. Moody Construction,"3300 Riverwood Pkwy SE",Atlanta,GA,30339,Construction,Verified
+Engineering Design Technologies,"100 Hartsfield Centre Pkwy",Atlanta,GA,30354,Engineering,Verified
+Legacy Automotive Group,Atlanta,Atlanta,GA,,Automotive,Verified
+Wade Ford,"3860 South Cobb Dr",Smyrna,GA,30080,Auto Dealership,Historic Black-owned
+Mercedes-Benz of Buckhead,"2799 Piedmont Rd NE",Atlanta,GA,30305,Auto Dealership,Black-owned Dealer Group
+Jackson Acura,"4345 Riverside Dr",Roswell,GA,30076,Auto Dealership,Black-owned Dealer Group
+Black Coffee ATL,"1246 Allene Ave SW",Atlanta,GA,30310,Coffee Shop,Verified
+Big Peach Running Co.,Multiple Locations,Atlanta,GA,,Running Store,Verified
+FACE FOUNDRIÉ,"1055 Howell Mill Rd",Atlanta,GA,30318,Spa,Verified
+DBS Sounds,"6604 GA-85",Riverdale,GA,30274,Music Store,Verified
+Butter.ATL,"Atlanta",Atlanta,GA,,Media & Streetwear,Verified
+3 Parks Wine,"670 North Highland Ave NE",Atlanta,GA,30306,Wine Shop,Verified
+3 Parks Wine (BeltLine),"Atlanta BeltLine Eastside Trail",Atlanta,GA,,Wine Bar,Verified
+Souk Bō'hēmian,"675 Ponce De Leon Ave NE",Atlanta,GA,30308,Home Decor & Lifestyle,Verified
+The Village Market,"675 Ponce De Leon Ave NE",Atlanta,GA,30308,Marketplace,Verified
+The Village Retail,"675 Ponce De Leon Ave NE Suite 225",Atlanta,GA,30308,Retail Store,Verified
+Bridge Boutique,"675 Ponce De Leon Ave NE Unit N220",Atlanta,GA,30308,Fashion Boutique,Verified
+Versus ATL,"323 Nelson St SW",Atlanta,GA,30313,Sneaker Boutique,Verified
+Atlanta Influences Everything,"Atlanta",Atlanta,GA,,Apparel Brand,Verified
+A Ma Maniére,"969 Marietta St NW",Atlanta,GA,30318,Sneaker Boutique,Verified
+Westside Creamery,"880 Glenwood Ave SE",Atlanta,GA,30316,Ice Cream Shop,Verified
+Just Add Honey Tea Company,"770 Glenwood Ave SE",Atlanta,GA,30316,Tea House,Verified
+Honeysuckle Moon,"1099 Boulevard SE",Atlanta,GA,30312,Natural Skincare,Verified
+Iwi Fresh Garden Day Spa,"1800 Jonesboro Rd SE",Atlanta,GA,30315,Spa,Verified
+Celestial Spa,"2930 Cascade Rd SW",Atlanta,GA,30311,Spa,Verified
+FACE FOUNDRIÉ,"1055 Howell Mill Rd NW",Atlanta,GA,30318,Facial Spa,Verified
+D'lor Salon & Spa,"1180 Fairburn Rd SW",Atlanta,GA,30331,Salon & Spa,Verified
+Big Peach Running Co.,"Multiple Locations",Atlanta,GA,,Running Store,Verified
+Portrait Coffee Roasters,"1065 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Coffee Shop,Verified
+Black Coffee ATL,"1246 Allene Ave SW",Atlanta,GA,30310,Coffee Shop,Verified
+44th & 3rd Bookseller,"451 Lee St SW",Atlanta,GA,30310,Bookstore,Verified
+For Keeps,"171 Auburn Ave NE",Atlanta,GA,30303,Rare Bookstore,Verified
+ZuCot Gallery,"100 Centennial Olympic Park Dr",Atlanta,GA,30313,Art Gallery,Verified
+Gallery Anderson Smith,"120 Walker St SW",Atlanta,GA,30313,Art Gallery,Verified
+Black Art In America Gallery,"1802 Connally Dr",East Point,GA,30344,Art Gallery,Verified
+Citizens Trust Bank,"75 Piedmont Ave NE",Atlanta,GA,30303,Bank,Historic Black-owned
+Operation HOPE,"191 Peachtree St NE",Atlanta,GA,30303,Financial Nonprofit,Black-founded
+Russell Innovation Center for Entrepreneurs,"504 Fair St SW",Atlanta,GA,30313,Business Incubator,Verified
+The Gathering Spot,"384 Northyards Blvd NW",Atlanta,GA,30313,Private Club & Coworking,Verified
+Oh! My Nappy Hair Salon,Atlanta,Atlanta,GA,,Hair Salon,Verified
+Big Bethel A.M.E. Church,"220 Auburn Ave NE",Atlanta,GA,30303,Historic Church,Historic Black Institution
+Elizabeth Baptist Church,"4245 Cascade Rd SW",Atlanta,GA,30331,Church,Historic Black Institution
+Wright Orthodontics,"6000 Lake Forrest Dr NW",Atlanta,GA,30328,Orthodontist,Verified
+Bronner Bros.,"3525 Piedmont Rd NE",Atlanta,GA,30305,Beauty Company,Historic Black-owned
+The Beehive,"1250 Caroline St NE",Atlanta,GA,30307,Boutique Marketplace,Verified
+Nourish Botanica,"652 Angier Ave NE",Atlanta,GA,30308,Plant Shop,Verified
+The Sober Social,"52 Decatur St SE",Atlanta,GA,30303,Alcohol-Free Lounge,Verified
+Purpose Built Hair Studio,Atlanta,Atlanta,GA,,Hair Salon,Likely Black-owned
+Peezy Headz,Atlanta,Atlanta,GA,,Hair Care,Likely Black-owned
+Axum Culture,Atlanta,Atlanta,GA,,African Retail,Likely Black-owned
+DBSCphloes,Atlanta,Atlanta,GA,,Fashion Brand,Likely Black-owned
+Kubuni Afrique,"1540 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,African Imports,Verified
+Black on the Block,Atlanta,Atlanta,GA,,Community Marketplace,Verified
+The Village Market,"675 Ponce De Leon Ave NE",Atlanta,GA,30308,Entrepreneur Marketplace,Verified
+Russell Innovation Center,"504 Fair St SW",Atlanta,GA,30313,Business Incubator,Verified
+Atlanta Daily World,Atlanta,Atlanta,GA,,Newspaper,Historic Black-owned
+The Atlanta Voice,"633 Pryor St SW",Atlanta,GA,30312,Newspaper,Black-owned
+Rolling Out Magazine,Atlanta,Atlanta,GA,,Media,Black-owned
+Hot 107.9,"101 Marietta St NW",Atlanta,GA,30303,Radio Station,Black-owned
+V-103 Radio,"101 Marietta St NW",Atlanta,GA,30303,Radio Station,Black-focused
+Citizens Trust Bank,"75 Piedmont Ave NE",Atlanta,GA,30303,Bank,Historic Black-owned
+Operation HOPE,"191 Peachtree St NE",Atlanta,GA,30303,Financial Education,Black-founded
+H.J. Russell & Company,"191 Peachtree St NE",Atlanta,GA,30303,Construction,Historic Black-owned
+C.D. Moody Construction,"3300 Riverwood Pkwy",Atlanta,GA,30339,Construction,Black-owned
+Engineering Design Technologies,"100 Hartsfield Centre Pkwy",Atlanta,GA,30354,Engineering,Black-owned
+Black Art In America Gallery,"1802 Connally Dr",East Point,GA,30344,Art Gallery,Verified
+Ballethnic Dance Company,"2587 Cheney St",East Point,GA,30344,Dance Company,Verified
+APEX Museum,"135 Auburn Ave NE",Atlanta,GA,30303,Museum,Historic Black Institution
+Auburn Avenue Research Library,"101 Auburn Ave NE",Atlanta,GA,30303,Library,Historic Black Institution
+Feet Retreat & Spa,"Atlanta",Atlanta,GA,,Spa,Verified
+Cafe Resistance,"Atlanta",Atlanta,GA,,Coffee Shop,Verified
+The Book Cellar,"Atlanta",Atlanta,GA,,Bookstore,Verified
+Wade Group Concierge,"Atlanta",Atlanta,GA,,Concierge Service,Verified
+Honey Plzzzz,"Atlanta",Atlanta,GA,,Dessert Shop,Verified
+Big Peach Running Co.,"Multiple Locations",Atlanta,GA,,Running Store,Verified
+Clutch Bicycle Shop,"404 Murphy Ave SW",Atlanta,GA,30310,Bicycle Shop,Verified
+Kubuni Afrique,"1540 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,African Gifts,Verified
+Gallery 992,"992 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Art Gallery,Verified
+Shrine of the Black Madonna,"946 Ralph David Abernathy Blvd SW",Atlanta,GA,30310,Cultural Center,Verified
+Sanktuari of Self,"Atlanta",Atlanta,GA,,Wellness Center,Verified
+Healthful Essence,"Atlanta",Atlanta,GA,,Health & Wellness,Verified
+Atlanta Influences Everything,"Atlanta",Atlanta,GA,,Media & Apparel,Verified
+Butter.ATL,"Atlanta",Atlanta,GA,,Streetwear Brand,Verified
+The Village Market,"675 Ponce De Leon Ave NE",Atlanta,GA,30308,Small Business Marketplace,Verified
+Russell Innovation Center for Entrepreneurs,"504 Fair St SW",Atlanta,GA,30313,Business Incubator,Verified
+Citizens Trust Bank,"75 Piedmont Ave NE",Atlanta,GA,30303,Bank,Historic Black-owned
+Operation HOPE,"191 Peachtree St NE",Atlanta,GA,30303,Financial Education,Black-founded
+The Gathering Spot,"384 Northyards Blvd NW",Atlanta,GA,30313,Coworking & Networking,Verified
+Atlanta Daily World,"Atlanta",Atlanta,GA,,Newspaper,Historic Black-owned
+The Atlanta Voice,"633 Pryor St SW",Atlanta,GA,30312,Newspaper,Black-owned
+Hot 107.9 FM,"101 Marietta St NW",Atlanta,GA,30303,Radio Station,Black-owned
+Bronner Bros.,"3525 Piedmont Rd NE",Atlanta,GA,30305,Beauty Company,Historic Black-owned
+Black Art In America Gallery,"1802 Connally Dr",East Point,GA,30344,Art Gallery,Verified
+APEX Museum,"135 Auburn Ave NE",Atlanta,GA,30303,Museum,Historic Black Institution
+Hammonds House Museum,"503 Peeples St SW",Atlanta,GA,30310,Museum,Verified
+Omenala Griot Afrocentric Museum,"337 Dargan Pl SW",Atlanta,GA,30310,Museum,Verified
+Ballethnic Dance Company,"2587 Cheney St",East Point,GA,30344,Dance Company,Verified
+ZuCot Gallery,"100 Centennial Olympic Park Dr",Atlanta,GA,30313,Art Gallery,Verified
+Auburn Avenue Research Library,"101 Auburn Ave NE",Atlanta,GA,30303,Library & Archive,Historic Black Institution

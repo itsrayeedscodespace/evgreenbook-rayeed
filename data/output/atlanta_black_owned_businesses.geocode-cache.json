@@ -1,0 +1,2810 @@
+{
+  "atl_137a342d85d93244": {
+    "status": "MATCH",
+    "latitude": 33.794272,
+    "longitude": -84.351127,
+    "matchedAddress": "North Highland Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "670 North Highland Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:29:30.492Z"
+  },
+  "atl_0e25d09037505723": {
+    "status": "MATCH",
+    "latitude": 33.774699,
+    "longitude": -84.364863,
+    "matchedAddress": "Atlanta BeltLine Eastside Trail, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "Atlanta BeltLine Eastside Trail, Atlanta, GA",
+    "checkedAt": "2026-07-24T17:29:30.970Z"
+  },
+  "atl_5a0deb205d9f5ad1": {
+    "status": "MATCH",
+    "latitude": 33.731824,
+    "longitude": -84.401914,
+    "matchedAddress": "847 McDaniel Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "847 McDaniel St SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:29:31.393Z"
+  },
+  "atl_d50f8e0cdedb0951": {
+    "status": "MATCH",
+    "latitude": 33.754097,
+    "longitude": -84.371715,
+    "matchedAddress": "485 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "485 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:30:30.869Z"
+  },
+  "atl_7640bc7610f0f19c": {
+    "status": "MATCH",
+    "latitude": 33.731786,
+    "longitude": -84.414193,
+    "matchedAddress": "Lee Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "451 Lee St SW Unit B, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:30:36.177Z"
+  },
+  "atl_87f466e553d79b56": {
+    "status": "MATCH",
+    "latitude": 33.737571,
+    "longitude": -84.415401,
+    "matchedAddress": "640 Evans Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "640 Evans St SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:30:37.455Z"
+  },
+  "atl_3c52fb840981f90e": {
+    "status": "MATCH",
+    "latitude": 33.778741,
+    "longitude": -84.409328,
+    "matchedAddress": "969 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "969 Marietta St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:30:38.723Z"
+  },
+  "atl_bbffa752db24ff6b": {
+    "status": "MATCH",
+    "latitude": 33.776249,
+    "longitude": -84.272479,
+    "matchedAddress": "Franklin Street, Avondale Estates, GA, USA",
+    "confidence": 0.8,
+    "query": "40 Franklin St Suite 500, Avondale Estates, GA, 30002",
+    "checkedAt": "2026-07-24T17:30:43.981Z"
+  },
+  "atl_c7242735f7547ed9": {
+    "status": "MATCH",
+    "latitude": 33.75287,
+    "longitude": -84.474059,
+    "matchedAddress": "2636 Martin Luther King Jr Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2636 Martin Luther King Jr Dr SW Ste 10, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:30:49.283Z"
+  },
+  "atl_ddfc8082317f2c56": {
+    "status": "MATCH",
+    "latitude": 33.72219,
+    "longitude": -84.409805,
+    "matchedAddress": "University Avenue Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "352 University Ave SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:30:54.562Z"
+  },
+  "atl_dc368d98824aaf3f": {
+    "status": "MATCH",
+    "latitude": 33.731786,
+    "longitude": -84.414193,
+    "matchedAddress": "Lee Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "576 Lee St SW Suite 100, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:30:59.841Z"
+  },
+  "atl_bf495f2f80a55e69": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1442 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:31:01.127Z"
+  },
+  "atl_acc64295dc79af8a": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "956 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:31:02.398Z"
+  },
+  "atl_e844b477bcd10af3": {
+    "status": "MATCH",
+    "latitude": 33.57157,
+    "longitude": -84.413698,
+    "matchedAddress": "Riverdale, GA, USA",
+    "confidence": 0.6,
+    "query": "6814 GA-85, Riverdale, GA, 30274",
+    "checkedAt": "2026-07-24T17:31:03.678Z"
+  },
+  "atl_ba82327140c695b5": {
+    "status": "MATCH",
+    "latitude": 33.755434,
+    "longitude": -84.383103,
+    "matchedAddress": "135 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "135 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:31:04.953Z"
+  },
+  "atl_b02c551c6766e9ac": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "249 Ivan Allen Jr Blvd NW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:31:06.237Z"
+  },
+  "atl_c914f6c0468536ab": {
+    "status": "MATCH",
+    "latitude": 33.749979,
+    "longitude": -84.402959,
+    "matchedAddress": "170 Northside Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "170 Northside Dr SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:31:07.510Z"
+  },
+  "atl_550cd39c8fa49ee9": {
+    "status": "MATCH",
+    "latitude": 33.7542,
+    "longitude": -84.37404,
+    "matchedAddress": "415 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "415 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:31:08.783Z"
+  },
+  "atl_4bc7f4d3f79d1324": {
+    "status": "MATCH",
+    "latitude": 33.755272,
+    "longitude": -84.383942,
+    "matchedAddress": "101 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "101 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:31:10.065Z"
+  },
+  "atl_000f2b185fdd2d3e": {
+    "status": "MATCH",
+    "latitude": 33.754045,
+    "longitude": -84.379867,
+    "matchedAddress": "209 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "209 Edgewood Ave SE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:31:11.329Z"
+  },
+  "atl_ab25b262e8eb36ef": {
+    "status": "MATCH",
+    "latitude": 33.68438,
+    "longitude": -84.44331,
+    "matchedAddress": "2587 Cheney Street, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2587 Cheney St, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:31:12.595Z"
+  },
+  "atl_86340bd808df8f06": {
+    "status": "MATCH",
+    "latitude": 33.722189,
+    "longitude": -84.462519,
+    "matchedAddress": "2260 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2260 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:31:13.873Z"
+  },
+  "atl_2d2e7d9a952b17aa": {
+    "status": "MATCH",
+    "latitude": 33.755831,
+    "longitude": -84.380504,
+    "matchedAddress": "220 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "220 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:31:15.150Z"
+  },
+  "atl_af14a583bba8dc55": {
+    "status": "MATCH",
+    "latitude": 33.689891,
+    "longitude": -84.447484,
+    "matchedAddress": "1802 Connally Drive, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1802 Connally Dr, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:31:16.411Z"
+  },
+  "atl_93668c7e3cc310ec": {
+    "status": "MATCH",
+    "latitude": 33.689891,
+    "longitude": -84.447484,
+    "matchedAddress": "1802 Connally Drive, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1802 Connally Dr, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:31:17.679Z"
+  },
+  "atl_b0cc689137d11499": {
+    "status": "MATCH",
+    "latitude": 33.720668,
+    "longitude": -84.411102,
+    "matchedAddress": "1246 Allene Avenue SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1246 Allene Ave SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:31:18.942Z"
+  },
+  "atl_1783f359783e5fd8": {
+    "status": "MATCH",
+    "latitude": 33.704995,
+    "longitude": -84.377797,
+    "matchedAddress": "1800 Jonesboro Road SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1800 Jonesboro Rd SE Suite C, Atlanta, GA, 30315",
+    "checkedAt": "2026-07-24T17:31:24.224Z"
+  },
+  "atl_46fd52376bd7a727": {
+    "status": "MATCH",
+    "latitude": 33.794272,
+    "longitude": -84.351127,
+    "matchedAddress": "North Highland Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "668 N Highland Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:31:29.505Z"
+  },
+  "atl_5a8488a2c5375167": {
+    "status": "MATCH",
+    "latitude": 33.794272,
+    "longitude": -84.351127,
+    "matchedAddress": "North Highland Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "668 N Highland Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:31:34.783Z"
+  },
+  "atl_a71bf98cfcce6845": {
+    "status": "MATCH",
+    "latitude": 33.772394,
+    "longitude": -84.383925,
+    "matchedAddress": "Ponce de Leon Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "239 Ponce de Leon Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:31:40.077Z"
+  },
+  "atl_6f9801c546acda51": {
+    "status": "MATCH",
+    "latitude": 33.765383,
+    "longitude": -84.309007,
+    "matchedAddress": "West College Avenue, Decatur, GA, USA",
+    "confidence": 0.8,
+    "query": "722 W College Ave, Decatur, GA, 30030",
+    "checkedAt": "2026-07-24T17:31:45.363Z"
+  },
+  "atl_40979b9c34e52438": {
+    "status": "MATCH",
+    "latitude": 33.749556,
+    "longitude": -84.378227,
+    "matchedAddress": "349 Decatur Street SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "349 Decatur St SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:31:46.624Z"
+  },
+  "atl_f5f010ab2803ce46": {
+    "status": "MATCH",
+    "latitude": 33.663264,
+    "longitude": -84.446553,
+    "matchedAddress": "3387 Main Street, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3387 Main St, College Park, GA, 30337",
+    "checkedAt": "2026-07-24T17:31:47.879Z"
+  },
+  "atl_fac9d01184c262ad": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE Unit N220, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:31:53.172Z"
+  },
+  "atl_981a94e829977dd5": {
+    "status": "MATCH",
+    "latitude": 33.850742,
+    "longitude": -84.378636,
+    "matchedAddress": "3525 Piedmont Road NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3525 Piedmont Rd NE, Atlanta, GA, 30305",
+    "checkedAt": "2026-07-24T17:31:54.438Z"
+  },
+  "atl_e443465058cc2deb": {
+    "status": "MATCH",
+    "latitude": 33.751636,
+    "longitude": -84.398519,
+    "matchedAddress": "329 Nelson Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "329 Nelson St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:31:55.708Z"
+  },
+  "atl_f52b5d8251136d0e": {
+    "status": "MATCH",
+    "latitude": 33.65877,
+    "longitude": -84.408801,
+    "matchedAddress": "North Central Avenue, Hapeville, GA, USA",
+    "confidence": 0.8,
+    "query": "625 N Central Ave, Hapeville, GA, 30354",
+    "checkedAt": "2026-07-24T17:32:00.972Z"
+  },
+  "atl_d0ba2d2eac6f11a8": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "3300 Riverwood Pkwy SE, Atlanta, GA, 30339",
+    "checkedAt": "2026-07-24T17:32:02.249Z"
+  },
+  "atl_49bcfa483afef4d9": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "2315 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:32:03.530Z"
+  },
+  "atl_60ade50393213c6e": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "464 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:32:04.802Z"
+  },
+  "atl_7028e8b0463ab3ed": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "43 Jesse Hill Jr Dr NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:32:06.099Z"
+  },
+  "atl_1d96e5933b28a352": {
+    "status": "MATCH",
+    "latitude": 33.695463,
+    "longitude": -84.486477,
+    "matchedAddress": "3000 Campbellton Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3000 Campbellton Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:32:07.372Z"
+  },
+  "atl_7a6cd3a4126a8444": {
+    "status": "MATCH",
+    "latitude": 33.771013,
+    "longitude": -84.29873,
+    "matchedAddress": "Decatur, GA, USA",
+    "confidence": 0.6,
+    "query": "2237 Candler Rd, Decatur, GA, 30032",
+    "checkedAt": "2026-07-24T17:32:08.637Z"
+  },
+  "atl_604fac53a0295f79": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1115 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:32:09.912Z"
+  },
+  "atl_012354ada91f1aef": {
+    "status": "MATCH",
+    "latitude": 33.759478,
+    "longitude": -84.38693,
+    "matchedAddress": "17 Andrew Young International Boulevard NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "17 Andrew Young International Blvd NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:32:11.183Z"
+  },
+  "atl_a1f5dac647d51103": {
+    "status": "MATCH",
+    "latitude": 33.719701,
+    "longitude": -84.48331,
+    "matchedAddress": "2930 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2930 Cascade Rd, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:32:12.447Z"
+  },
+  "atl_1282c509cdb8894b": {
+    "status": "MATCH",
+    "latitude": 33.737419,
+    "longitude": -84.415672,
+    "matchedAddress": "Evans Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "646 Evans St SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:32:17.713Z"
+  },
+  "atl_d79d6534133ae4d0": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "42 Georgia Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:32:18.985Z"
+  },
+  "atl_adacd5038075182e": {
+    "status": "MATCH",
+    "latitude": 33.917179,
+    "longitude": -84.379862,
+    "matchedAddress": "5920 Roswell Road, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "5920 Roswell Rd, Sandy Springs, GA, 30328",
+    "checkedAt": "2026-07-24T17:32:20.250Z"
+  },
+  "atl_9d27a31366a4bf1c": {
+    "status": "MATCH",
+    "latitude": 33.756675,
+    "longitude": -84.381862,
+    "matchedAddress": "75 Piedmont Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "75 Piedmont Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:32:21.527Z"
+  },
+  "atl_b3aec1a70c08b7a7": {
+    "status": "MATCH",
+    "latitude": 33.725585,
+    "longitude": -84.418806,
+    "matchedAddress": "Murphy Avenue Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "404 Murphy Ave SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:32:26.794Z"
+  },
+  "atl_59da9934610820ba": {
+    "status": "MATCH",
+    "latitude": 33.755667,
+    "longitude": -84.375723,
+    "matchedAddress": "364 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "364 Auburn Ave NE STE 2, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:32:32.062Z"
+  },
+  "atl_17e7ec213682098b": {
+    "status": "MATCH",
+    "latitude": 33.757565,
+    "longitude": -84.365257,
+    "matchedAddress": "Irwin Street Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "454 Irwin St NE Suite 204, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:32:37.349Z"
+  },
+  "atl_716d7d605ed29cb0": {
+    "status": "MATCH",
+    "latitude": 33.762626,
+    "longitude": -84.334214,
+    "matchedAddress": "1630 Dekalb Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1630 DeKalb Ave NE, Atlanta, GA, 30307",
+    "checkedAt": "2026-07-24T17:32:38.611Z"
+  },
+  "atl_40d2a3b8322d7e42": {
+    "status": "MATCH",
+    "latitude": 33.733817,
+    "longitude": -84.349179,
+    "matchedAddress": "752 Moreland Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "752 Moreland Ave SE, Atlanta, GA, 30316",
+    "checkedAt": "2026-07-24T17:32:39.885Z"
+  },
+  "atl_736f1bcdca722d59": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "3300 Cobb Pkwy SE Ste 104, Atlanta, GA, 30339",
+    "checkedAt": "2026-07-24T17:32:41.170Z"
+  },
+  "atl_5ca48a10eff880dd": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "290 Hilderbrand Dr, Atlanta, GA, 30328",
+    "checkedAt": "2026-07-24T17:32:42.445Z"
+  },
+  "atl_a8aa86247d167a80": {
+    "status": "MATCH",
+    "latitude": 33.68278,
+    "longitude": -84.440583,
+    "matchedAddress": "Main Street, East Point, GA, USA",
+    "confidence": 0.8,
+    "query": "2637 Main St, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:32:47.708Z"
+  },
+  "atl_790600d71d1fbabc": {
+    "status": "MATCH",
+    "latitude": 33.57157,
+    "longitude": -84.413698,
+    "matchedAddress": "Riverdale, GA, USA",
+    "confidence": 0.6,
+    "query": "6604 GA-85, Riverdale, GA, 30274",
+    "checkedAt": "2026-07-24T17:32:48.975Z"
+  },
+  "atl_72504f70962f939c": {
+    "status": "MATCH",
+    "latitude": 33.774154,
+    "longitude": -84.348959,
+    "matchedAddress": "Briarcliff Road Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "2566 Briarcliff Rd NE Suite 101, Atlanta, GA, 30329",
+    "checkedAt": "2026-07-24T17:32:54.246Z"
+  },
+  "atl_0d801fafcd3bfb2f": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "4245 Cascade Rd SW, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:32:55.519Z"
+  },
+  "atl_b949c4d1452acc29": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "100 Hartsfield Centre Pkwy, Atlanta, GA, 30354",
+    "checkedAt": "2026-07-24T17:32:56.793Z"
+  },
+  "atl_1a496658a352bd65": {
+    "status": "MATCH",
+    "latitude": 33.745889,
+    "longitude": -84.403858,
+    "matchedAddress": "327 Peters Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "327 Peters St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:32:58.051Z"
+  },
+  "atl_8219e2d61a75ff4f": {
+    "status": "MATCH",
+    "latitude": 33.802331,
+    "longitude": -84.41496,
+    "matchedAddress": "Howell Mill Road Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1055 Howell Mill Rd, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:33:03.319Z"
+  },
+  "atl_0705413231cbb7fb": {
+    "status": "MATCH",
+    "latitude": 33.758198,
+    "longitude": -84.393147,
+    "matchedAddress": "Centennial Olympic Park Drive Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "110 Centennial Olympic Park Dr NW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:33:08.595Z"
+  },
+  "atl_58674113e15d0d0e": {
+    "status": "MATCH",
+    "latitude": 33.754216,
+    "longitude": -84.37634,
+    "matchedAddress": "345 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "345 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:33:09.860Z"
+  },
+  "atl_a54603b06c0e34c5": {
+    "status": "MATCH",
+    "latitude": 33.755216,
+    "longitude": -84.381853,
+    "matchedAddress": "171 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "171 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:11.142Z"
+  },
+  "atl_91c6cbf72057990b": {
+    "status": "MATCH",
+    "latitude": 33.755216,
+    "longitude": -84.381853,
+    "matchedAddress": "171 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "171 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:12.400Z"
+  },
+  "atl_d76a349a1657d719": {
+    "status": "MATCH",
+    "latitude": 33.755216,
+    "longitude": -84.381853,
+    "matchedAddress": "171 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "171 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:13.662Z"
+  },
+  "atl_add007d761295d0b": {
+    "status": "MATCH",
+    "latitude": 33.773519,
+    "longitude": -84.506929,
+    "matchedAddress": "Bolton Road Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "2011 Bolton Rd NW #107, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:33:18.923Z"
+  },
+  "atl_6a8382ad58312a68": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "992 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:33:20.215Z"
+  },
+  "atl_19c5a70d1566aa49": {
+    "status": "MATCH",
+    "latitude": 33.793225,
+    "longitude": -84.386025,
+    "matchedAddress": "1401 Peachtree Street NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1401 Peachtree St NE Suite A200, Atlanta, GA, 30309",
+    "checkedAt": "2026-07-24T17:33:25.486Z"
+  },
+  "atl_47cbf31d31c6be91": {
+    "status": "MATCH",
+    "latitude": 33.770814,
+    "longitude": -84.365104,
+    "matchedAddress": "665 North Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "665 North Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:33:26.756Z"
+  },
+  "atl_7a616d0a6ffe2f5e": {
+    "status": "MATCH",
+    "latitude": 33.722822,
+    "longitude": -84.500018,
+    "matchedAddress": "Cascade Road, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "3695 Cascade Rd, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:33:32.027Z"
+  },
+  "atl_625ad1efe0c7baaf": {
+    "status": "MATCH",
+    "latitude": 33.722822,
+    "longitude": -84.500018,
+    "matchedAddress": "Cascade Road, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "3695 Cascade Rd, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:33:37.302Z"
+  },
+  "atl_1ecd1081588d7d3e": {
+    "status": "MATCH",
+    "latitude": 33.681458,
+    "longitude": -84.536731,
+    "matchedAddress": "Butner Road, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "3220 Butner Rd #260, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:33:42.579Z"
+  },
+  "atl_c3fde163b165bfe8": {
+    "status": "MATCH",
+    "latitude": 33.759075,
+    "longitude": -84.387005,
+    "matchedAddress": "191 E Peachtree Street NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "191 Peachtree St NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:43.860Z"
+  },
+  "atl_4edda397e7fc57eb": {
+    "status": "MATCH",
+    "latitude": 33.741215,
+    "longitude": -84.420976,
+    "matchedAddress": "503 Peeples Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "503 Peeples St SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:33:45.131Z"
+  },
+  "atl_1c30bb95e93ce824": {
+    "status": "MATCH",
+    "latitude": 33.749782,
+    "longitude": -84.39962,
+    "matchedAddress": "177 Peters Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "177 Peters St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:33:46.397Z"
+  },
+  "atl_5be6c6f610bd921f": {
+    "status": "MATCH",
+    "latitude": 33.740233,
+    "longitude": -84.344777,
+    "matchedAddress": "1308 Glenwood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1308 Glenwood Ave SE, Atlanta, GA, 30316",
+    "checkedAt": "2026-07-24T17:33:47.671Z"
+  },
+  "atl_81258534caea9006": {
+    "status": "MATCH",
+    "latitude": 33.724894,
+    "longitude": -84.369903,
+    "matchedAddress": "1099 Boulevard SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1099 Boulevard SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:33:48.934Z"
+  },
+  "atl_b700c16cb0d543a1": {
+    "status": "MATCH",
+    "latitude": 33.756997,
+    "longitude": -84.392006,
+    "matchedAddress": "101 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "101 Marietta St NW, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:50.202Z"
+  },
+  "atl_24acefe17492bfe6": {
+    "status": "MATCH",
+    "latitude": 33.756997,
+    "longitude": -84.392006,
+    "matchedAddress": "101 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "101 Marietta St NW, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:51.470Z"
+  },
+  "atl_5593da004d02cdfd": {
+    "status": "MATCH",
+    "latitude": 33.756997,
+    "longitude": -84.392006,
+    "matchedAddress": "101 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "101 Marietta St NW, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:33:52.739Z"
+  },
+  "atl_7595e9c1df5bf7d0": {
+    "status": "MATCH",
+    "latitude": 33.778268,
+    "longitude": -84.38433,
+    "matchedAddress": "Peachtree Street Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1800 Peachtree St NE #101, Atlanta, GA, 30309",
+    "checkedAt": "2026-07-24T17:33:58.029Z"
+  },
+  "atl_49da94b45bb903e0": {
+    "status": "MATCH",
+    "latitude": 33.704995,
+    "longitude": -84.377797,
+    "matchedAddress": "1800 Jonesboro Road SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1800 Jonesboro Rd SE, Atlanta, GA, 30315",
+    "checkedAt": "2026-07-24T17:33:59.293Z"
+  },
+  "atl_5adcd1a19e6bfc2b": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "880 M.L.K. Jr Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:34:00.555Z"
+  },
+  "atl_f4d90831f5e35925": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "558 Main St NE, Atlanta, GA, 30324",
+    "checkedAt": "2026-07-24T17:34:01.820Z"
+  },
+  "atl_5ddd52a6c88728b4": {
+    "status": "MATCH",
+    "latitude": 33.884936,
+    "longitude": -84.462518,
+    "matchedAddress": "100 Galleria Parkway SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "100 Galleria Pkwy SE, Atlanta, GA, 30339",
+    "checkedAt": "2026-07-24T17:34:03.083Z"
+  },
+  "atl_024112ccbe0781e1": {
+    "status": "MATCH",
+    "latitude": 33.988005,
+    "longitude": -84.31904,
+    "matchedAddress": "Riverside Drive, Roswell, GA, USA",
+    "confidence": 0.8,
+    "query": "4345 Riverside Dr, Roswell, GA, 30076",
+    "checkedAt": "2026-07-24T17:34:08.360Z"
+  },
+  "atl_53bdd8a70f26e868": {
+    "status": "MATCH",
+    "latitude": 33.660278,
+    "longitude": -84.447372,
+    "matchedAddress": "Main Street, College Park, GA, USA",
+    "confidence": 0.8,
+    "query": "3815 Main St, College Park, GA, 30337",
+    "checkedAt": "2026-07-24T17:34:13.636Z"
+  },
+  "atl_603f0a358686f1b0": {
+    "status": "MATCH",
+    "latitude": 33.739335,
+    "longitude": -84.384244,
+    "matchedAddress": "559 Martin Street SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "559 Martin St SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:34:14.900Z"
+  },
+  "atl_15e50c410f415957": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "4514 Washington Rd, Atlanta, GA, 30349",
+    "checkedAt": "2026-07-24T17:34:16.171Z"
+  },
+  "atl_3ae33b8904d38e51": {
+    "status": "MATCH",
+    "latitude": 33.85844,
+    "longitude": -84.3402,
+    "matchedAddress": "Brookhaven, GA, USA",
+    "confidence": 0.6,
+    "query": "705 Town Blvd NE, Brookhaven, GA, 30319",
+    "checkedAt": "2026-07-24T17:34:17.448Z"
+  },
+  "atl_3a598f0967fe99e8": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "3365 W Hospital Ave, Atlanta, GA, 30341",
+    "checkedAt": "2026-07-24T17:34:18.716Z"
+  },
+  "atl_ff41301ddec7fa47": {
+    "status": "MATCH",
+    "latitude": 33.843039,
+    "longitude": -84.380722,
+    "matchedAddress": "56 east Andrews Drive NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "56 E Andrews Dr NW, Atlanta, GA, 30305",
+    "checkedAt": "2026-07-24T17:34:19.993Z"
+  },
+  "atl_8579d5f4b174710b": {
+    "status": "MATCH",
+    "latitude": 33.75772,
+    "longitude": -84.365375,
+    "matchedAddress": "660 Irwin Street NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "660 Irwin St NE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:34:21.269Z"
+  },
+  "atl_7a7a23d18a92e707": {
+    "status": "MATCH",
+    "latitude": 33.803515,
+    "longitude": -84.407874,
+    "matchedAddress": "Northside Drive Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1000 Northside Dr NW Suite 504, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:34:26.559Z"
+  },
+  "atl_c5094883844f4f37": {
+    "status": "MATCH",
+    "latitude": 33.68278,
+    "longitude": -84.440583,
+    "matchedAddress": "Main Street, East Point, GA, USA",
+    "confidence": 0.8,
+    "query": "2781 Main St, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:34:31.817Z"
+  },
+  "atl_76ee09608577ce50": {
+    "status": "MATCH",
+    "latitude": 33.849594,
+    "longitude": -84.36664,
+    "matchedAddress": "3376 Peachtree Road NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3376 Peachtree Rd NE, Atlanta, GA, 30326",
+    "checkedAt": "2026-07-24T17:34:33.089Z"
+  },
+  "atl_73d9442302858ea2": {
+    "status": "MATCH",
+    "latitude": 33.755715,
+    "longitude": -84.381776,
+    "matchedAddress": "180 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "180 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:34:34.358Z"
+  },
+  "atl_4f261e1cefb781e4": {
+    "status": "MATCH",
+    "latitude": 33.772865,
+    "longitude": -84.37986,
+    "matchedAddress": "224 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "224 Ponce de Leon Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:34:35.637Z"
+  },
+  "atl_63abca53cf67a7a1": {
+    "status": "MATCH",
+    "latitude": 33.831047,
+    "longitude": -84.367796,
+    "matchedAddress": "2799 Piedmont Road NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2799 Piedmont Rd NE, Atlanta, GA, 30305",
+    "checkedAt": "2026-07-24T17:34:36.906Z"
+  },
+  "atl_3afa78f3ad89fb76": {
+    "status": "MATCH",
+    "latitude": 33.605896,
+    "longitude": -84.471817,
+    "matchedAddress": "5495 Old National Highway, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "5495 Old National Hwy, College Park, GA, 30349",
+    "checkedAt": "2026-07-24T17:34:38.178Z"
+  },
+  "atl_6e1882033c28f539": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "357 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:34:39.466Z"
+  },
+  "atl_a4797f8bc7bfe54e": {
+    "status": "MATCH",
+    "latitude": 33.695586,
+    "longitude": -84.418401,
+    "matchedAddress": "Sylvan Road, East Point, GA, USA",
+    "confidence": 0.8,
+    "query": "2418 Sylvan Rd, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:34:44.740Z"
+  },
+  "atl_1f4e4f45fe519696": {
+    "status": "MATCH",
+    "latitude": 33.695586,
+    "longitude": -84.418401,
+    "matchedAddress": "Sylvan Road, East Point, GA, USA",
+    "confidence": 0.8,
+    "query": "2418 Sylvan Rd, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:34:50.026Z"
+  },
+  "atl_2cf40046b6ea1da5": {
+    "status": "MATCH",
+    "latitude": 33.782008,
+    "longitude": -84.413016,
+    "matchedAddress": "999 Brady Avenue NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "999 Brady Ave NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:34:51.294Z"
+  },
+  "atl_64cfd6c5a798ab24": {
+    "status": "MATCH",
+    "latitude": 33.76644,
+    "longitude": -84.365951,
+    "matchedAddress": "652 Angier Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "652 Angier Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:34:52.563Z"
+  },
+  "atl_4ada826a5b7db84d": {
+    "status": "MATCH",
+    "latitude": 33.852995,
+    "longitude": -84.362893,
+    "matchedAddress": "3500 Peachtree Road NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3500 Peachtree Rd NE, Atlanta, GA, 30326",
+    "checkedAt": "2026-07-24T17:34:53.838Z"
+  },
+  "atl_80e94c8e2918d3e9": {
+    "status": "MATCH",
+    "latitude": 33.755701,
+    "longitude": -84.379978,
+    "matchedAddress": "238 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "238 Auburn Ave NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:34:55.103Z"
+  },
+  "atl_d67c216e477d8ede": {
+    "status": "MATCH",
+    "latitude": 33.658417,
+    "longitude": -84.502386,
+    "matchedAddress": "Marketplace Blvd, East Point, GA, USA",
+    "confidence": 0.8,
+    "query": "3675 Marketplace Blvd, East Point, GA, 30344",
+    "checkedAt": "2026-07-24T17:35:00.369Z"
+  },
+  "atl_1099679a1a045ecc": {
+    "status": "MATCH",
+    "latitude": 33.749782,
+    "longitude": -84.39962,
+    "matchedAddress": "177 Peters Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "177 Peters St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:35:01.793Z"
+  },
+  "atl_5db4df390a1bf1d8": {
+    "status": "MATCH",
+    "latitude": 33.799822,
+    "longitude": -84.369711,
+    "matchedAddress": "Piedmont Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1540 Piedmont Ave NE, Atlanta, GA, 30324",
+    "checkedAt": "2026-07-24T17:35:07.123Z"
+  },
+  "atl_4d9731335422b6a2": {
+    "status": "MATCH",
+    "latitude": 33.745854,
+    "longitude": -84.424485,
+    "matchedAddress": "337 Dargan Place SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "337 Dargan Pl SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:35:08.392Z"
+  },
+  "atl_7ec410e7df492747": {
+    "status": "MATCH",
+    "latitude": 33.775335,
+    "longitude": -84.419148,
+    "matchedAddress": "970 Jefferson Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "970 Jefferson St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:35:09.653Z"
+  },
+  "atl_ac3e395f91121730": {
+    "status": "MATCH",
+    "latitude": 33.759075,
+    "longitude": -84.387005,
+    "matchedAddress": "191 E Peachtree Street NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "191 Peachtree St NE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:35:10.925Z"
+  },
+  "atl_1ad828693eed6162": {
+    "status": "MATCH",
+    "latitude": 33.722396,
+    "longitude": -84.463972,
+    "matchedAddress": "2287 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2287 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:35:12.193Z"
+  },
+  "atl_978b3ab8ba512b6d": {
+    "status": "MATCH",
+    "latitude": 33.722396,
+    "longitude": -84.463972,
+    "matchedAddress": "2287 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2287 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:35:13.468Z"
+  },
+  "atl_bedd0dd837b9ca32": {
+    "status": "MATCH",
+    "latitude": 33.722396,
+    "longitude": -84.463972,
+    "matchedAddress": "2287 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2287 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:35:14.730Z"
+  },
+  "atl_924f49a9136b0305": {
+    "status": "MATCH",
+    "latitude": 33.745032,
+    "longitude": -84.40405,
+    "matchedAddress": "350 Peters Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "350 Peters St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:35:15.997Z"
+  },
+  "atl_2539846f9a83a2cc": {
+    "status": "MATCH",
+    "latitude": 33.742897,
+    "longitude": -84.40819,
+    "matchedAddress": "Northside Drive Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "180 Northside Dr SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:35:21.260Z"
+  },
+  "atl_14741166cf50e3c5": {
+    "status": "MATCH",
+    "latitude": 33.742897,
+    "longitude": -84.40819,
+    "matchedAddress": "Northside Drive Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "180 Northside Dr SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:35:26.542Z"
+  },
+  "atl_7f31ad2dbffc62a4": {
+    "status": "MATCH",
+    "latitude": 33.925503,
+    "longitude": -84.315759,
+    "matchedAddress": "Chamblee Dunwoody Road, Dunwoody, GA, USA",
+    "confidence": 0.8,
+    "query": "5531 Chamblee Dunwoody Rd, Dunwoody, GA, 30338",
+    "checkedAt": "2026-07-24T17:35:31.808Z"
+  },
+  "atl_3dad7648ded91e43": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "939 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:35:33.088Z"
+  },
+  "atl_a695f0d30ffdb645": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1065 Ralph David Abernathy Blvd SW #A, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:35:34.367Z"
+  },
+  "atl_bab81cb82d6df923": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1065 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:35:35.638Z"
+  },
+  "atl_adfec36a5cbddf28": {
+    "status": "MATCH",
+    "latitude": 33.786009,
+    "longitude": -84.396683,
+    "matchedAddress": "296 14th Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "296 14th St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:35:36.907Z"
+  },
+  "atl_36e3740b14a5e33f": {
+    "status": "MATCH",
+    "latitude": 33.782698,
+    "longitude": -84.418936,
+    "matchedAddress": "950 West Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "950 West Marietta St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:35:38.209Z"
+  },
+  "atl_6345b46eab5a3d14": {
+    "status": "MATCH",
+    "latitude": 33.787606,
+    "longitude": -84.358889,
+    "matchedAddress": "Amsterdam Avenue Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "553 Amsterdam Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:35:43.494Z"
+  },
+  "atl_fde00302264a5991": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1120 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:35:44.773Z"
+  },
+  "atl_a358048a39ee8b58": {
+    "status": "MATCH",
+    "latitude": 33.788133,
+    "longitude": -84.416979,
+    "matchedAddress": "886 Huff Road NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "886 Huff Rd NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:35:46.057Z"
+  },
+  "atl_4d76d6d62a7123d1": {
+    "status": "MATCH",
+    "latitude": 33.698717,
+    "longitude": -84.483792,
+    "matchedAddress": "Campbellton Road Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "4485 Campbellton Rd SW Suite A, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:35:51.344Z"
+  },
+  "atl_3ebc428b7a9d81f2": {
+    "status": "MATCH",
+    "latitude": 33.792709,
+    "longitude": -84.397848,
+    "matchedAddress": "1380 Atlantic Drive NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1380 Atlantic Dr NW Suite 14170, Atlanta, GA, 30363",
+    "checkedAt": "2026-07-24T17:35:56.624Z"
+  },
+  "atl_469ac7e77b1fd31e": {
+    "status": "MATCH",
+    "latitude": 33.777231,
+    "longitude": -84.407688,
+    "matchedAddress": "907 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "907 Marietta St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:35:57.909Z"
+  },
+  "atl_91e9cb55b95d8105": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "4715 S Atlanta Rd SE, Atlanta, GA, 30339",
+    "checkedAt": "2026-07-24T17:35:59.195Z"
+  },
+  "atl_27151d3e4498ded4": {
+    "status": "MATCH",
+    "latitude": 33.748246,
+    "longitude": -84.404077,
+    "matchedAddress": "504 Fair Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "504 Fair St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:36:00.469Z"
+  },
+  "atl_4fe89ed98bc1baff": {
+    "status": "MATCH",
+    "latitude": 33.748246,
+    "longitude": -84.404077,
+    "matchedAddress": "504 Fair Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "504 Fair St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:36:01.746Z"
+  },
+  "atl_30d212918ca3bc92": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "946 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:36:03.039Z"
+  },
+  "atl_50a96bd1089e5d47": {
+    "status": "MATCH",
+    "latitude": 33.725131,
+    "longitude": -84.323382,
+    "matchedAddress": "1066 Fayetteville Road SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1066 Fayetteville Rd SE, Atlanta, GA, 30316",
+    "checkedAt": "2026-07-24T17:36:04.310Z"
+  },
+  "atl_c2599c27bf9ed94d": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "476 Edgewood Ave SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:36:05.594Z"
+  },
+  "atl_791d33b14cb17134": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "1542 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:36:06.889Z"
+  },
+  "atl_6c8d0dfee8be5b37": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:36:08.172Z"
+  },
+  "atl_f7bfceb0e7a2a106": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:36:09.467Z"
+  },
+  "atl_805fa8c2fb9a4216": {
+    "status": "MATCH",
+    "latitude": 33.772205,
+    "longitude": -84.352706,
+    "matchedAddress": "652 North Highland Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "652 N Highland Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:36:10.746Z"
+  },
+  "atl_84c220439ce2dd6c": {
+    "status": "MATCH",
+    "latitude": 33.749201,
+    "longitude": -84.421218,
+    "matchedAddress": "1017 Fair Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1017 Fair St SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:36:12.032Z"
+  },
+  "atl_75d300b1a1cb8210": {
+    "status": "MATCH",
+    "latitude": 33.772674,
+    "longitude": -84.352825,
+    "matchedAddress": "664 North Highland Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "664 North Highland Ave NE, Atlanta, GA, 30306",
+    "checkedAt": "2026-07-24T17:36:13.316Z"
+  },
+  "atl_3cc05dabf1bbd87f": {
+    "status": "MATCH",
+    "latitude": 33.765049,
+    "longitude": -84.341605,
+    "matchedAddress": "1404 Mclendon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1404 McLendon Ave NE, Atlanta, GA, 30307",
+    "checkedAt": "2026-07-24T17:36:14.600Z"
+  },
+  "atl_67e43c92fc38dd69": {
+    "status": "MATCH",
+    "latitude": 33.743588,
+    "longitude": -84.412649,
+    "matchedAddress": "Westview Drive Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "440 Westview Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:36:19.892Z"
+  },
+  "atl_7c95ddb49a14712a": {
+    "status": "MATCH",
+    "latitude": 33.823227,
+    "longitude": -84.367354,
+    "matchedAddress": "Piedmont Road Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "2591 Piedmont Rd NE, Atlanta, GA, 30324",
+    "checkedAt": "2026-07-24T17:36:25.181Z"
+  },
+  "atl_d78e2a062e9f005b": {
+    "status": "MATCH",
+    "latitude": 33.766039,
+    "longitude": -84.348761,
+    "matchedAddress": "417 Moreland Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "417 Moreland Ave NE, Atlanta, GA, 30307",
+    "checkedAt": "2026-07-24T17:36:26.458Z"
+  },
+  "atl_4deb6c07f860e698": {
+    "status": "MATCH",
+    "latitude": 33.764964,
+    "longitude": -84.395728,
+    "matchedAddress": "375 Luckie Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "375 Luckie St NW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:36:27.752Z"
+  },
+  "atl_df3d99655a76a7b8": {
+    "status": "MATCH",
+    "latitude": 33.733115,
+    "longitude": -84.422955,
+    "matchedAddress": "White Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1020 White St SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:36:33.046Z"
+  },
+  "atl_8bec0f89d3960ede": {
+    "status": "MATCH",
+    "latitude": 33.759563,
+    "longitude": -84.371101,
+    "matchedAddress": "480 John Wesley Dobbs Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "480 John Wesley Dobbs Ave NE #130, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:36:38.332Z"
+  },
+  "atl_0fafd3899ab3a8f3": {
+    "status": "MATCH",
+    "latitude": 33.771013,
+    "longitude": -84.29873,
+    "matchedAddress": "Decatur, GA, USA",
+    "confidence": 0.6,
+    "query": "114 E Ponce de Leon Ave, Decatur, GA, 30030",
+    "checkedAt": "2026-07-24T17:36:39.635Z"
+  },
+  "atl_93fd5cbb66eabe6d": {
+    "status": "MATCH",
+    "latitude": 33.920813,
+    "longitude": -84.381683,
+    "matchedAddress": "230 Hammond Drive, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "230 Hammond Dr, Sandy Springs, GA, 30328",
+    "checkedAt": "2026-07-24T17:36:40.906Z"
+  },
+  "atl_55e31ca7a37d8faa": {
+    "status": "MATCH",
+    "latitude": 33.747703,
+    "longitude": -84.44211,
+    "matchedAddress": "Ralph David Abernathy Boulevard, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1059 Ralph David Abernathy Blvd, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:36:46.197Z"
+  },
+  "atl_35c0b4924f65dacc": {
+    "status": "MATCH",
+    "latitude": 33.726436,
+    "longitude": -84.41813,
+    "matchedAddress": "Sylvan Road Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "2036 Sylvan Rd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:36:51.476Z"
+  },
+  "atl_f9667360d3c907e6": {
+    "status": "MATCH",
+    "latitude": 33.59075,
+    "longitude": -84.469277,
+    "matchedAddress": "6035 Old National Highway, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "6035 Old National Hwy, College Park, GA, 30349",
+    "checkedAt": "2026-07-24T17:36:52.754Z"
+  },
+  "atl_de75cbb63c5dc1a7": {
+    "status": "MATCH",
+    "latitude": 33.763315,
+    "longitude": -84.41018,
+    "matchedAddress": "320 Sunset Avenue NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "320 Sunset Ave NW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:36:54.038Z"
+  },
+  "atl_c0845b48493d2c49": {
+    "status": "MATCH",
+    "latitude": 33.737614,
+    "longitude": -84.394936,
+    "matchedAddress": "633 Pryor Street SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "633 Pryor St SW, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:36:55.328Z"
+  },
+  "atl_b0db50e41bb736ee": {
+    "status": "MATCH",
+    "latitude": 33.722189,
+    "longitude": -84.462519,
+    "matchedAddress": "2260 Cascade Road SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2260 Cascade Rd SW, Atlanta, GA, 30311",
+    "checkedAt": "2026-07-24T17:36:56.610Z"
+  },
+  "atl_20a34f0bc96cbcb7": {
+    "status": "MATCH",
+    "latitude": 33.803515,
+    "longitude": -84.407874,
+    "matchedAddress": "Northside Drive Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1000 Northside Dr NW Ste 505, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:37:01.910Z"
+  },
+  "atl_830209d6c071a136": {
+    "status": "MATCH",
+    "latitude": 33.758672,
+    "longitude": -84.347969,
+    "matchedAddress": "1250 Caroline Street NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1250 Caroline St NE, Atlanta, GA, 30307",
+    "checkedAt": "2026-07-24T17:37:03.213Z"
+  },
+  "atl_7fb672746e19720d": {
+    "status": "MATCH",
+    "latitude": 33.748056,
+    "longitude": -84.415837,
+    "matchedAddress": "830 Westview Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "830 Westview Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:37:04.507Z"
+  },
+  "atl_33c70ed165eb063a": {
+    "status": "MATCH",
+    "latitude": 33.748056,
+    "longitude": -84.415837,
+    "matchedAddress": "830 Westview Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "830 Westview Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:37:05.794Z"
+  },
+  "atl_8c26ece6cec7615f": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "262 Edgewood Ave SE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:37:07.090Z"
+  },
+  "atl_bd551401273af29b": {
+    "status": "MATCH",
+    "latitude": 33.749556,
+    "longitude": -84.378227,
+    "matchedAddress": "349 Decatur Street SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "349 Decatur St SE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:37:08.370Z"
+  },
+  "atl_6a066ed7863c5fd2": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "810 M.L.K. Jr Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:37:09.645Z"
+  },
+  "atl_f65ff20ddb338da8": {
+    "status": "MATCH",
+    "latitude": 33.754376,
+    "longitude": -84.41398,
+    "matchedAddress": "810 Martin Luther King Jr Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "810 Martin Luther King Jr Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-24T17:37:10.937Z"
+  },
+  "atl_d68fce513e68a660": {
+    "status": "MATCH",
+    "latitude": 33.768912,
+    "longitude": -84.403111,
+    "matchedAddress": "Northyards Blvd. NW, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "384 Northyards Blvd NW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:37:16.225Z"
+  },
+  "atl_8087db398663f7db": {
+    "status": "MATCH",
+    "latitude": 33.755504,
+    "longitude": -84.365549,
+    "matchedAddress": "661 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "661 Auburn Ave NE Suite 280, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:37:21.499Z"
+  },
+  "atl_ebbdd4b255c8860e": {
+    "status": "MATCH",
+    "latitude": 33.802331,
+    "longitude": -84.41496,
+    "matchedAddress": "Howell Mill Road Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1170 Howell Mill Rd NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:37:26.796Z"
+  },
+  "atl_fa92f387afeb6f2c": {
+    "status": "MATCH",
+    "latitude": 33.751391,
+    "longitude": -84.385223,
+    "matchedAddress": "Decatur Street Southeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "52 Decatur St SE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:37:32.125Z"
+  },
+  "atl_a267f4b00c66af1a": {
+    "status": "MATCH",
+    "latitude": 33.735108,
+    "longitude": -84.441535,
+    "matchedAddress": "Fulton County, GA, USA",
+    "confidence": 0.4,
+    "query": "5829 Campbellton Rd SW, South Fulton, GA, 30331",
+    "checkedAt": "2026-07-24T17:37:33.423Z"
+  },
+  "atl_ab84bcbe7029a1fc": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE Suite 225, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:37:38.732Z"
+  },
+  "atl_5b904d0a1aadaf99": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:37:40.041Z"
+  },
+  "atl_82a96dadd8415ee8": {
+    "status": "MATCH",
+    "latitude": 33.772321,
+    "longitude": -84.365348,
+    "matchedAddress": "675 Ponce de Leon Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "675 Ponce De Leon Ave NE Suite 225, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:37:45.348Z"
+  },
+  "atl_d238871ecb428aa0": {
+    "status": "MATCH",
+    "latitude": 33.655801,
+    "longitude": -84.499576,
+    "matchedAddress": "3523 Camp Creek Parkway, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "3523 Camp Creek Pkwy, Atlanta, GA, 30331",
+    "checkedAt": "2026-07-24T17:37:46.630Z"
+  },
+  "atl_eb363a151c26af8d": {
+    "status": "MATCH",
+    "latitude": 33.771013,
+    "longitude": -84.29873,
+    "matchedAddress": "Decatur, GA, USA",
+    "confidence": 0.6,
+    "query": "4051 Covington Hwy, Decatur, GA, 30032",
+    "checkedAt": "2026-07-24T17:37:47.906Z"
+  },
+  "atl_f154d0c5f8dcc008": {
+    "status": "MATCH",
+    "latitude": 33.830575,
+    "longitude": -84.35684,
+    "matchedAddress": "2770 Lenox Road NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "2770 Lenox Rd NE, Atlanta, GA, 30324",
+    "checkedAt": "2026-07-24T17:37:49.216Z"
+  },
+  "atl_617202a4ea38651d": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "191 Ralph David Abernathy Blvd SW, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-24T17:37:50.514Z"
+  },
+  "atl_6aeed0ddf11436e3": {
+    "status": "MATCH",
+    "latitude": 33.787837,
+    "longitude": -84.393425,
+    "matchedAddress": "1210 Fowler Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1210 Fowler St NW Suite N, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:37:55.800Z"
+  },
+  "atl_d5e5ca6e608afb6b": {
+    "status": "MATCH",
+    "latitude": 33.789207,
+    "longitude": -84.425599,
+    "matchedAddress": "1133 Huff Road NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1133 Huff Rd NW Suite D, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:38:01.124Z"
+  },
+  "atl_c662d66c5df2db08": {
+    "status": "MATCH",
+    "latitude": 33.760484,
+    "longitude": -84.395187,
+    "matchedAddress": "Marietta Street Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "962 Marietta St NW, Atlanta, GA, 30318",
+    "checkedAt": "2026-07-24T17:38:06.419Z"
+  },
+  "atl_7402f708cd2df0c5": {
+    "status": "MATCH",
+    "latitude": 33.756997,
+    "longitude": -84.392006,
+    "matchedAddress": "101 Marietta Street NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "101 Marietta St NW, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:38:07.703Z"
+  },
+  "atl_ecee0b0079fbccd9": {
+    "status": "MATCH",
+    "latitude": 33.773252,
+    "longitude": -84.388836,
+    "matchedAddress": "Spring Street Northwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "610 Spring St NW, Atlanta, GA, 30308",
+    "checkedAt": "2026-07-24T17:38:12.997Z"
+  },
+  "atl_15355152e9949012": {
+    "status": "MATCH",
+    "latitude": 33.751047,
+    "longitude": -84.400412,
+    "matchedAddress": "Nelson Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "323 Nelson St SW, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:38:18.287Z"
+  },
+  "atl_c370b299f38af6ac": {
+    "status": "MATCH",
+    "latitude": 33.750281,
+    "longitude": -84.391823,
+    "matchedAddress": "Mitchell Street Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "213 Mitchell St SW, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-24T17:38:23.566Z"
+  },
+  "atl_69ed69fba668b507": {
+    "status": "MATCH",
+    "latitude": 33.660278,
+    "longitude": -84.447372,
+    "matchedAddress": "Main Street, College Park, GA, USA",
+    "confidence": 0.8,
+    "query": "3721 Main St, College Park, GA, 30337",
+    "checkedAt": "2026-07-24T17:38:28.853Z"
+  },
+  "atl_a432d07a21d9e369": {
+    "status": "MATCH",
+    "latitude": 33.860266,
+    "longitude": -84.518652,
+    "matchedAddress": "3860 South Cobb Drive, Smyrna, GA, USA",
+    "confidence": 1,
+    "query": "3860 South Cobb Dr, Smyrna, GA, 30080",
+    "checkedAt": "2026-07-24T17:38:30.135Z"
+  },
+  "atl_70529ec91e2de90a": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "980 Ralph David Abernathy Blvd SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-24T17:38:31.421Z"
+  },
+  "atl_de57b1064e2c4d00": {
+    "status": "MATCH",
+    "latitude": 33.740456,
+    "longitude": -84.358365,
+    "matchedAddress": "880 Glenwood Ave SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "880 Glenwood Ave SE, Atlanta, GA, 30316",
+    "checkedAt": "2026-07-24T17:38:32.702Z"
+  },
+  "atl_0c11473c10e4dfa3": {
+    "status": "MATCH",
+    "latitude": 33.769805,
+    "longitude": -84.414581,
+    "matchedAddress": "Atlanta, GA, USA",
+    "confidence": 0.6,
+    "query": "6000 Lake Forrest Dr NW, Atlanta, GA, 30328",
+    "checkedAt": "2026-07-24T17:38:33.982Z"
+  },
+  "atl_48ed7ed8e5aacd37": {
+    "status": "MATCH",
+    "latitude": 33.75841,
+    "longitude": -84.346862,
+    "matchedAddress": "Caroline Street Northeast, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "1253 Caroline St NE Suite E110, Atlanta, GA, 30307",
+    "checkedAt": "2026-07-24T17:38:39.270Z"
+  },
+  "atl_c73f6419ada471a1": {
+    "status": "MATCH",
+    "latitude": 33.757106,
+    "longitude": -84.396573,
+    "matchedAddress": "100 Centennial Olympic Park Drive NW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "100 Centennial Olympic Park Dr, Atlanta, GA, 30313",
+    "checkedAt": "2026-07-24T17:38:40.560Z"
+  },
+  "atl_a6d3fa963018d898": {
+    "status": "MATCH",
+    "latitude": 33.526433,
+    "longitude": -86.793855,
+    "matchedAddress": "6th Avenue North, Birmingham, AL, USA",
+    "confidence": 0.8,
+    "query": "1530 6th Ave N, Birmingham, AL, 35203",
+    "checkedAt": "2026-07-30T12:00:10.525Z"
+  },
+  "atl_35c209020b483ad2": {
+    "status": "MATCH",
+    "latitude": 38.299729,
+    "longitude": -77.458061,
+    "matchedAddress": "601 Princess Anne Street, Fredericksburg, VA, USA",
+    "confidence": 1,
+    "query": "601 Princess Anne St, Fredericksburg, VA, 22401",
+    "checkedAt": "2026-07-30T12:00:11.864Z"
+  },
+  "atl_02af3e1fa6acfd50": {
+    "status": "MATCH",
+    "latitude": 33.515474,
+    "longitude": -86.814663,
+    "matchedAddress": "1510 5th Avenue North, Birmingham, AL, USA",
+    "confidence": 1,
+    "query": "1510 5th Ave N, Birmingham, AL, 35203",
+    "checkedAt": "2026-07-30T12:00:13.214Z"
+  },
+  "atl_3aa07c2fd536576b": {
+    "status": "MATCH",
+    "latitude": 42.359986,
+    "longitude": -71.065211,
+    "matchedAddress": "46 Joy Street, Boston, MA, USA",
+    "confidence": 1,
+    "query": "46 Joy St, Boston, MA, 02114",
+    "checkedAt": "2026-07-30T12:00:14.550Z"
+  },
+  "atl_72d057ddf7261e87": {
+    "status": "MATCH",
+    "latitude": 35.861887,
+    "longitude": -119.387757,
+    "matchedAddress": "4011 Grant Drive, Earlimart, CA, USA",
+    "confidence": 1,
+    "query": "4011 Grant Dr, Earlimart, CA, 93219",
+    "checkedAt": "2026-07-30T12:00:15.871Z"
+  },
+  "atl_79922330f020f081": {
+    "status": "MATCH",
+    "latitude": 38.85662,
+    "longitude": -76.976892,
+    "matchedAddress": "1901 Fort Place SE, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1901 Fort Pl SE, Washington, DC, 20020",
+    "checkedAt": "2026-07-30T12:00:17.199Z"
+  },
+  "atl_7ea0dafea8b9e3c9": {
+    "status": "MATCH",
+    "latitude": 40.810112,
+    "longitude": -73.949888,
+    "matchedAddress": "253 West 125th Street, New York, NY, USA",
+    "confidence": 1,
+    "query": "253 W 125th St, New York, NY, 10027",
+    "checkedAt": "2026-07-30T12:00:18.550Z"
+  },
+  "atl_9815a3cdc8a8a20c": {
+    "status": "MATCH",
+    "latitude": 33.712062,
+    "longitude": -84.405406,
+    "matchedAddress": "1560 Metropolitan Parkway SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "1560 Metropolitan Pkwy SW, Atlanta, GA, 30310",
+    "checkedAt": "2026-07-30T12:00:19.889Z"
+  },
+  "atl_c101f745393b72bc": {
+    "status": "MATCH",
+    "latitude": 30.423529,
+    "longitude": -81.646949,
+    "matchedAddress": "North Main Street Drive, Jacksonville, FL, USA",
+    "confidence": 0.8,
+    "query": "4807 N Main St, Jacksonville, FL, 32208",
+    "checkedAt": "2026-07-30T12:00:25.236Z"
+  },
+  "atl_4806e4d7a7e994f1": {
+    "status": "MATCH",
+    "latitude": 38.860422,
+    "longitude": -76.996151,
+    "matchedAddress": "1230 Sumner Road SE, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1230 Sumner Rd SE, Washington, DC, 20020",
+    "checkedAt": "2026-07-30T12:00:26.566Z"
+  },
+  "atl_179fba69971e3146": {
+    "status": "MATCH",
+    "latitude": 30.326028,
+    "longitude": -81.65599,
+    "matchedAddress": "119 East Bay Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "119 E Bay St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:00:27.910Z"
+  },
+  "atl_cd703602e8e63e93": {
+    "status": "MATCH",
+    "latitude": 35.139387,
+    "longitude": -90.051441,
+    "matchedAddress": "203 Beale Street, Memphis, TN, USA",
+    "confidence": 1,
+    "query": "203 Beale St, Memphis, TN, 38103",
+    "checkedAt": "2026-07-30T12:00:29.223Z"
+  },
+  "atl_9db089fede81bfb8": {
+    "status": "MATCH",
+    "latitude": 38.917158,
+    "longitude": -77.028774,
+    "matchedAddress": "1213 U Street NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1213 U St NW, Washington, DC, 20009",
+    "checkedAt": "2026-07-30T12:00:30.558Z"
+  },
+  "atl_626a58b6fc8ae0f1": {
+    "status": "MATCH",
+    "latitude": 29.212062,
+    "longitude": -81.031175,
+    "matchedAddress": "640 Doctor Mary McLeod Bethune Boulevard, Daytona Beach, FL, USA",
+    "confidence": 1,
+    "query": "640 Dr Mary McLeod Bethune Blvd, Daytona Beach, FL, 32114",
+    "checkedAt": "2026-07-30T12:00:31.915Z"
+  },
+  "atl_ae4f0403b59070d4": {
+    "status": "MATCH",
+    "latitude": 32.312767,
+    "longitude": -90.188716,
+    "matchedAddress": "North Farish Street, Jackson, MS, USA",
+    "confidence": 0.8,
+    "query": "509 N Farish St, Jackson, MS, 39202",
+    "checkedAt": "2026-07-30T12:00:37.332Z"
+  },
+  "atl_533cdbe04191d4cf": {
+    "status": "MATCH",
+    "latitude": 25.782259,
+    "longitude": -80.197805,
+    "matchedAddress": "819 NW 2nd Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "819 NW 2nd Ave, Miami, FL, 33136",
+    "checkedAt": "2026-07-30T12:00:38.679Z"
+  },
+  "atl_0cb12125ff0ef87c": {
+    "status": "MATCH",
+    "latitude": 35.492947,
+    "longitude": -96.482157,
+    "matchedAddress": "Boley, OK, USA",
+    "confidence": 0.6,
+    "query": "10 W Grant St, Boley, OK, 74829",
+    "checkedAt": "2026-07-30T12:00:40.016Z"
+  },
+  "atl_d4547ec23608da53": {
+    "status": "MATCH",
+    "latitude": 35.492947,
+    "longitude": -96.482157,
+    "matchedAddress": "Boley, OK, USA",
+    "confidence": 0.6,
+    "query": "10 W Grant St, Boley, OK, 74829",
+    "checkedAt": "2026-07-30T12:00:41.334Z"
+  },
+  "atl_5f76c74a4315c185": {
+    "status": "MATCH",
+    "latitude": 41.831073,
+    "longitude": -87.620955,
+    "matchedAddress": "East 35th Street, Near South Side, Chicago, IL, USA",
+    "confidence": 0.8,
+    "query": "411 E 35th St, Chicago, IL, 60616",
+    "checkedAt": "2026-07-30T12:00:46.735Z"
+  },
+  "atl_b97b5b322e1f7930": {
+    "status": "MATCH",
+    "latitude": 41.831073,
+    "longitude": -87.620955,
+    "matchedAddress": "East 35th Street, Near South Side, Chicago, IL, USA",
+    "confidence": 0.8,
+    "query": "411 E 35th St, Chicago, IL, 60616",
+    "checkedAt": "2026-07-30T12:00:52.085Z"
+  },
+  "atl_2ebe8c41821fe8bb": {
+    "status": "MATCH",
+    "latitude": 33.754376,
+    "longitude": -84.41398,
+    "matchedAddress": "810 Martin Luther King Jr Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "810 Martin Luther King Jr Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-30T12:00:53.431Z"
+  },
+  "atl_c70d727cdb266d1c": {
+    "status": "MATCH",
+    "latitude": 34.015929,
+    "longitude": -118.283601,
+    "matchedAddress": "600 State Drive, Los Angeles, CA, USA",
+    "confidence": 1,
+    "query": "600 State Dr, Los Angeles, CA, 90037",
+    "checkedAt": "2026-07-30T12:00:54.838Z"
+  },
+  "atl_71f2d422ac7d628d": {
+    "status": "MATCH",
+    "latitude": 34.037871,
+    "longitude": -118.240133,
+    "matchedAddress": "South Central Avenue, Los Angeles, CA, USA",
+    "confidence": 0.8,
+    "query": "4222 S Central Ave, Los Angeles, CA, 90011",
+    "checkedAt": "2026-07-30T12:01:00.202Z"
+  },
+  "atl_ce163fa92ada0465": {
+    "status": "MATCH",
+    "latitude": 34.037871,
+    "longitude": -118.240133,
+    "matchedAddress": "South Central Avenue, Los Angeles, CA, USA",
+    "confidence": 0.8,
+    "query": "4222 S Central Ave, Los Angeles, CA, 90011",
+    "checkedAt": "2026-07-30T12:01:05.578Z"
+  },
+  "atl_cea5af38863349d7": {
+    "status": "MATCH",
+    "latitude": 42.358773,
+    "longitude": -83.061038,
+    "matchedAddress": "315 East Warren Avenue, Detroit, MI, USA",
+    "confidence": 1,
+    "query": "315 E Warren Ave, Detroit, MI, 48201",
+    "checkedAt": "2026-07-30T12:01:06.908Z"
+  },
+  "atl_1e8cd0cdb149b546": {
+    "status": "MATCH",
+    "latitude": 32.78074,
+    "longitude": -79.931344,
+    "matchedAddress": "188 Meeting Street, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "188 Meeting St, Charleston, SC, 29401",
+    "checkedAt": "2026-07-30T12:01:08.241Z"
+  },
+  "atl_6400f6e5c0822cd9": {
+    "status": "MATCH",
+    "latitude": 32.780834,
+    "longitude": -79.928262,
+    "matchedAddress": "41 South Market Street, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "41 S Market St, Charleston, SC, 29401",
+    "checkedAt": "2026-07-30T12:01:09.583Z"
+  },
+  "atl_c59ba1a3f6ffa30c": {
+    "status": "MATCH",
+    "latitude": 39.934227,
+    "longitude": -75.531081,
+    "matchedAddress": "Cheyney University, PA, USA",
+    "confidence": 0.6,
+    "query": "1837 University Cir, Cheyney, PA, 19319",
+    "checkedAt": "2026-07-30T12:01:10.900Z"
+  },
+  "atl_560e69b4d98ff439": {
+    "status": "MATCH",
+    "latitude": 33.750569,
+    "longitude": -84.413037,
+    "matchedAddress": "223 James P Brawley Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "223 James P Brawley Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-30T12:01:12.232Z"
+  },
+  "atl_2bb8250013ddf033": {
+    "status": "MATCH",
+    "latitude": 35.861887,
+    "longitude": -119.387757,
+    "matchedAddress": "4011 Grant Drive, Earlimart, CA, USA",
+    "confidence": 1,
+    "query": "4011 Grant Dr, Earlimart, CA, 93219",
+    "checkedAt": "2026-07-30T12:01:13.540Z"
+  },
+  "atl_a3600b259a54a64c": {
+    "status": "MATCH",
+    "latitude": 30.327948,
+    "longitude": -81.659909,
+    "matchedAddress": "128 West Adams Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "128 W Adams St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:01:14.869Z"
+  },
+  "atl_7f42351900ba6e3f": {
+    "status": "MATCH",
+    "latitude": 45.536161,
+    "longitude": -122.572033,
+    "matchedAddress": "Northeast Hancock Street, Portland, OR, USA",
+    "confidence": 0.8,
+    "query": "213-215 NE Hancock St, Portland, OR, 97212",
+    "checkedAt": "2026-07-30T12:01:20.230Z"
+  },
+  "atl_2a5c3bd3d44c44ab": {
+    "status": "MATCH",
+    "latitude": 29.995895,
+    "longitude": -90.063376,
+    "matchedAddress": "2601 Gentilly Boulevard, New Orleans, LA, USA",
+    "confidence": 1,
+    "query": "2601 Gentilly Blvd, New Orleans, LA, 70122",
+    "checkedAt": "2026-07-30T12:01:21.560Z"
+  },
+  "atl_8d4dff4f716b5902": {
+    "status": "MATCH",
+    "latitude": 29.96806,
+    "longitude": -90.078499,
+    "matchedAddress": "2301 Orleans Ave, New Orleans, LA, USA",
+    "confidence": 1,
+    "query": "2301 Orleans Ave, New Orleans, LA, 70119",
+    "checkedAt": "2026-07-30T12:01:22.899Z"
+  },
+  "atl_4575f83b2fcee1e1": {
+    "status": "MATCH",
+    "latitude": 34.037871,
+    "longitude": -118.240133,
+    "matchedAddress": "South Central Avenue, Los Angeles, CA, USA",
+    "confidence": 0.8,
+    "query": "4225 S Central Ave, Los Angeles, CA, 90011",
+    "checkedAt": "2026-07-30T12:01:28.265Z"
+  },
+  "atl_b9497954c09b629b": {
+    "status": "MATCH",
+    "latitude": 41.791761,
+    "longitude": -87.607054,
+    "matchedAddress": "740 East 56th Place, Near South Side, Chicago, IL, USA",
+    "confidence": 1,
+    "query": "740 E 56th Pl, Chicago, IL, 60637",
+    "checkedAt": "2026-07-30T12:01:29.597Z"
+  },
+  "atl_d130635f189bda25": {
+    "status": "MATCH",
+    "latitude": 30.332639,
+    "longitude": -81.664252,
+    "matchedAddress": "613 West Ashley Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "613 W Ashley St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:01:30.953Z"
+  },
+  "atl_48bfe4d8e161b519": {
+    "status": "MATCH",
+    "latitude": 32.794536,
+    "longitude": -79.935177,
+    "matchedAddress": "60 America Street, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "60 America St, Charleston, SC, 29403",
+    "checkedAt": "2026-07-30T12:01:32.300Z"
+  },
+  "atl_78477979e1f42572": {
+    "status": "MATCH",
+    "latitude": 28.618568,
+    "longitude": -81.38205,
+    "matchedAddress": "344 E Kennedy Blvd, Maitland, FL, USA",
+    "confidence": 1,
+    "query": "344 E Kennedy Blvd, Eatonville, FL, 32751",
+    "checkedAt": "2026-07-30T12:01:33.610Z"
+  },
+  "atl_f75058c79964eca9": {
+    "status": "MATCH",
+    "latitude": 35.0726,
+    "longitude": -78.892474,
+    "matchedAddress": "1200 Murchison Road, Fayetteville, NC, USA",
+    "confidence": 1,
+    "query": "1200 Murchison Rd, Fayetteville, NC, 28301",
+    "checkedAt": "2026-07-30T12:01:34.941Z"
+  },
+  "atl_1eb09309bd994f62": {
+    "status": "MATCH",
+    "latitude": 36.166741,
+    "longitude": -86.803844,
+    "matchedAddress": "1000 17th Avenue North, Nashville, TN, USA",
+    "confidence": 1,
+    "query": "1000 17th Ave N, Nashville, TN, 37208",
+    "checkedAt": "2026-07-30T12:01:36.277Z"
+  },
+  "atl_c21b31fdbd968753": {
+    "status": "MATCH",
+    "latitude": 30.426807,
+    "longitude": -84.285107,
+    "matchedAddress": "1601 South Martin Luther King Junior Boulevard, Tallahassee, FL, USA",
+    "confidence": 1,
+    "query": "1601 S Martin Luther King Jr Blvd, Tallahassee, FL, 32307",
+    "checkedAt": "2026-07-30T12:01:37.632Z"
+  },
+  "atl_387396b2b4e5f022": {
+    "status": "MATCH",
+    "latitude": 38.920638,
+    "longitude": -77.0274,
+    "matchedAddress": "1100 Florida Avenue NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1100 Florida Ave NW, Washington, DC, 20009",
+    "checkedAt": "2026-07-30T12:01:38.970Z"
+  },
+  "atl_14ca959c53f509c8": {
+    "status": "MATCH",
+    "latitude": 29.929279,
+    "longitude": -81.325031,
+    "matchedAddress": "15 Fort Mose Trail, St. Augustine, FL, USA",
+    "confidence": 1,
+    "query": "15 Fort Mose Trl, St. Augustine, FL, 32084",
+    "checkedAt": "2026-07-30T12:01:40.317Z"
+  },
+  "atl_a52d27335c13e3ad": {
+    "status": "MATCH",
+    "latitude": 38.300372,
+    "longitude": -77.456074,
+    "matchedAddress": "601 Caroline Street, Fredericksburg, VA, USA",
+    "confidence": 1,
+    "query": "601 Caroline St, Fredericksburg, VA, 22401",
+    "checkedAt": "2026-07-30T12:01:41.638Z"
+  },
+  "atl_210ddf5b1345ba9b": {
+    "status": "MATCH",
+    "latitude": 32.521706,
+    "longitude": -92.71451,
+    "matchedAddress": "403 Main Street, Grambling, LA, USA",
+    "confidence": 1,
+    "query": "403 Main St, Grambling, LA, 71245",
+    "checkedAt": "2026-07-30T12:01:42.976Z"
+  },
+  "atl_73dad234fd452ad3": {
+    "status": "MATCH",
+    "latitude": 36.159754,
+    "longitude": -95.98555,
+    "matchedAddress": "23 North Greenwood Avenue, Tulsa, OK, USA",
+    "confidence": 1,
+    "query": "23 N Greenwood Ave, Tulsa, OK, 74120",
+    "checkedAt": "2026-07-30T12:01:44.305Z"
+  },
+  "atl_0c0917fd5b4b70e5": {
+    "status": "MATCH",
+    "latitude": 37.021907,
+    "longitude": -76.336384,
+    "matchedAddress": "100 East Queen Street, Hampton, VA, USA",
+    "confidence": 1,
+    "query": "100 E Queen St, Hampton, VA, 23668",
+    "checkedAt": "2026-07-30T12:01:45.632Z"
+  },
+  "atl_5e26dffcce4bbe57": {
+    "status": "MATCH",
+    "latitude": 35.985578,
+    "longitude": -78.897686,
+    "matchedAddress": "Old Fayetteville Street, Durham, NC, USA",
+    "confidence": 0.8,
+    "query": "804 Old Fayetteville St, Durham, NC, 27701",
+    "checkedAt": "2026-07-30T12:01:51.031Z"
+  },
+  "atl_1ad79f91a4d6cf09": {
+    "status": "MATCH",
+    "latitude": 35.985578,
+    "longitude": -78.897686,
+    "matchedAddress": "Old Fayetteville Street, Durham, NC, USA",
+    "confidence": 0.8,
+    "query": "804 Old Fayetteville St, Durham, NC, 27701",
+    "checkedAt": "2026-07-30T12:01:56.364Z"
+  },
+  "atl_90d69f180c1261e6": {
+    "status": "MATCH",
+    "latitude": 33.754807,
+    "longitude": -84.374235,
+    "matchedAddress": "407 Auburn Avenue NE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "407 Auburn Ave NE, Atlanta, GA, 30312",
+    "checkedAt": "2026-07-30T12:01:57.709Z"
+  },
+  "atl_8b28ab1784400f1f": {
+    "status": "MATCH",
+    "latitude": 25.814238,
+    "longitude": -80.240773,
+    "matchedAddress": "4240 NW 27th Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "4240 NW 27th Ave, Miami, FL, 33142",
+    "checkedAt": "2026-07-30T12:01:59.040Z"
+  },
+  "atl_3d9c82cb496bde9d": {
+    "status": "MATCH",
+    "latitude": 40.808711,
+    "longitude": -73.946828,
+    "matchedAddress": "125 West 125th Street, New York, NY, USA",
+    "confidence": 1,
+    "query": "125 W 125th St, New York, NY, 10027",
+    "checkedAt": "2026-07-30T12:02:00.375Z"
+  },
+  "atl_4c85d5b988fdf32c": {
+    "status": "MATCH",
+    "latitude": 38.921363,
+    "longitude": -77.021219,
+    "matchedAddress": "2400 6th Street NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "2400 6th St NW, Washington, DC, 20059",
+    "checkedAt": "2026-07-30T12:02:01.697Z"
+  },
+  "atl_01c2e3d96f36ec42": {
+    "status": "MATCH",
+    "latitude": 30.32821,
+    "longitude": -81.662103,
+    "matchedAddress": "315 West Forsyth Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "315 W Forsyth St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:02:03.030Z"
+  },
+  "atl_3e824715bfb1cfe1": {
+    "status": "MATCH",
+    "latitude": 32.788738,
+    "longitude": -79.925889,
+    "matchedAddress": "14 Wharfside Street, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "14 Wharfside St, Charleston, SC, 29401",
+    "checkedAt": "2026-07-30T12:02:04.373Z"
+  },
+  "atl_da3e114a58deca44": {
+    "status": "MATCH",
+    "latitude": 32.30835,
+    "longitude": -90.229913,
+    "matchedAddress": "Jackson, MS, USA",
+    "confidence": 0.6,
+    "query": "1400 John R Lynch St, Jackson, MS, 39217",
+    "checkedAt": "2026-07-30T12:02:05.738Z"
+  },
+  "atl_23e45db3f21e20cd": {
+    "status": "MATCH",
+    "latitude": 37.549002,
+    "longitude": -77.444889,
+    "matchedAddress": "1 -1/2 West Marshall Street, Richmond, VA, USA",
+    "confidence": 1,
+    "query": "2 W Marshall St, Richmond, VA, 23220",
+    "checkedAt": "2026-07-30T12:02:07.083Z"
+  },
+  "atl_8da4e0587beec5aa": {
+    "status": "MATCH",
+    "latitude": 30.333598,
+    "longitude": -81.661329,
+    "matchedAddress": "830 North Pearl Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "830 N Pearl St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:02:08.394Z"
+  },
+  "atl_f579b5561a0c7234": {
+    "status": "MATCH",
+    "latitude": 30.335067,
+    "longitude": -81.66679,
+    "matchedAddress": "829 North Davis Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "829 N Davis St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:02:09.752Z"
+  },
+  "atl_8ff03165214fc659": {
+    "status": "MATCH",
+    "latitude": 37.542376,
+    "longitude": -77.438495,
+    "matchedAddress": "416 East Grace Street, Richmond, VA, USA",
+    "confidence": 1,
+    "query": "416 E Grace St, Richmond, VA, 23219",
+    "checkedAt": "2026-07-30T12:02:11.120Z"
+  },
+  "atl_163954999053c4fb": {
+    "status": "MATCH",
+    "latitude": 34.364991,
+    "longitude": -89.538198,
+    "matchedAddress": "University, MS, USA",
+    "confidence": 0.6,
+    "query": "1570 Baltimore Pike, Lincoln University, PA, 19352",
+    "checkedAt": "2026-07-30T12:02:12.566Z"
+  },
+  "atl_c52ded9f07405b11": {
+    "status": "MATCH",
+    "latitude": 36.064835,
+    "longitude": -79.765319,
+    "matchedAddress": "Gorrell Street, Greensboro, NC, USA",
+    "confidence": 0.8,
+    "query": "442 Gorrell St, Greensboro, NC, 27406",
+    "checkedAt": "2026-07-30T12:02:17.887Z"
+  },
+  "atl_71e162280c04d2f3": {
+    "status": "MATCH",
+    "latitude": 35.0644,
+    "longitude": -78.892171,
+    "matchedAddress": "Blue Street, Fayetteville, NC, USA",
+    "confidence": 0.8,
+    "query": "700 Blue St, Fayetteville, NC, 28301",
+    "checkedAt": "2026-07-30T12:02:23.368Z"
+  },
+  "atl_f967001f7d0277d4": {
+    "status": "MATCH",
+    "latitude": 36.165315,
+    "longitude": -86.807454,
+    "matchedAddress": "1005 Dr D. B. Todd Jr. Boulevard, Nashville, TN, USA",
+    "confidence": 1,
+    "query": "1005 Dr D B Todd Jr Blvd, Nashville, TN, 37208",
+    "checkedAt": "2026-07-30T12:02:24.768Z"
+  },
+  "atl_b5a980385e93c353": {
+    "status": "MATCH",
+    "latitude": 25.943952,
+    "longitude": -80.243779,
+    "matchedAddress": "18605 NW 27th Avenue, Miami Gardens, FL, USA",
+    "confidence": 1,
+    "query": "18605 NW 27th Ave, Miami Gardens, FL, 33056",
+    "checkedAt": "2026-07-30T12:02:26.120Z"
+  },
+  "atl_5baa92df1d2964b5": {
+    "status": "MATCH",
+    "latitude": 40.80474,
+    "longitude": -73.952376,
+    "matchedAddress": "206 West 118th Street, New York, NY, USA",
+    "confidence": 1,
+    "query": "206 W 118th St, New York, NY, 10026",
+    "checkedAt": "2026-07-30T12:02:27.531Z"
+  },
+  "atl_c1d20088815d6417": {
+    "status": "MATCH",
+    "latitude": 33.748056,
+    "longitude": -84.415837,
+    "matchedAddress": "830 Westview Drive SW, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "830 Westview Dr SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-30T12:02:28.907Z"
+  },
+  "atl_f22e7670a040ba05": {
+    "status": "MATCH",
+    "latitude": 39.345224,
+    "longitude": -76.58502,
+    "matchedAddress": "1700 East Cold Spring Lane, Baltimore, MD, USA",
+    "confidence": 1,
+    "query": "1700 E Cold Spring Ln, Baltimore, MD, 21251",
+    "checkedAt": "2026-07-30T12:02:30.395Z"
+  },
+  "atl_1757ee229bace023": {
+    "status": "MATCH",
+    "latitude": 39.94332,
+    "longitude": -75.151712,
+    "matchedAddress": "419 South 6th Street, Philadelphia, PA, USA",
+    "confidence": 1,
+    "query": "419 S 6th St, Philadelphia, PA, 19147",
+    "checkedAt": "2026-07-30T12:02:31.927Z"
+  },
+  "atl_69a307d645280626": {
+    "status": "MATCH",
+    "latitude": 32.787437,
+    "longitude": -79.933118,
+    "matchedAddress": "110 Calhoun Street, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "110 Calhoun St, Charleston, SC, 29401",
+    "checkedAt": "2026-07-30T12:02:33.300Z"
+  },
+  "atl_2a21d56f0cf4be9d": {
+    "status": "MATCH",
+    "latitude": 33.880763,
+    "longitude": -90.727849,
+    "matchedAddress": "Mound Bayou, MS, USA",
+    "confidence": 0.6,
+    "query": "101 E Main St, Mound Bayou, MS, 38762",
+    "checkedAt": "2026-07-30T12:02:34.885Z"
+  },
+  "atl_ebd2ff54dc8d8311": {
+    "status": "MATCH",
+    "latitude": 33.880763,
+    "longitude": -90.727849,
+    "matchedAddress": "Mound Bayou, MS, USA",
+    "confidence": 0.6,
+    "query": "101 E Main St, Mound Bayou, MS, 38762",
+    "checkedAt": "2026-07-30T12:02:36.765Z"
+  },
+  "atl_28159966c9898f57": {
+    "status": "MATCH",
+    "latitude": 38.299312,
+    "longitude": -77.459129,
+    "matchedAddress": "309 Wolfe Street, Fredericksburg, VA, USA",
+    "confidence": 1,
+    "query": "309 Wolfe St, Fredericksburg, VA, 22401",
+    "checkedAt": "2026-07-30T12:02:38.173Z"
+  },
+  "atl_ad911a7c70b9855d": {
+    "status": "MATCH",
+    "latitude": 35.134642,
+    "longitude": -90.05758,
+    "matchedAddress": "450 Mulberry Street, Memphis, TN, USA",
+    "confidence": 1,
+    "query": "450 Mulberry St, Memphis, TN, 38103",
+    "checkedAt": "2026-07-30T12:02:39.491Z"
+  },
+  "atl_138b50ec11294d43": {
+    "status": "MATCH",
+    "latitude": 38.891009,
+    "longitude": -77.03265,
+    "matchedAddress": "1400 Constitution Avenue NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1400 Constitution Ave NW, Washington, DC, 20560",
+    "checkedAt": "2026-07-30T12:02:40.813Z"
+  },
+  "atl_82b9a2ba5e0d43ca": {
+    "status": "MATCH",
+    "latitude": 39.4052,
+    "longitude": -99.669043,
+    "matchedAddress": "Nicodemus, KS, USA",
+    "confidence": 0.6,
+    "query": "304 Washington Ave, Nicodemus, KS, 67625",
+    "checkedAt": "2026-07-30T12:02:42.138Z"
+  },
+  "atl_5b0a2ca81da3f89c": {
+    "status": "MATCH",
+    "latitude": 36.072178,
+    "longitude": -79.785196,
+    "matchedAddress": "East Market Street, Greensboro, NC, USA",
+    "confidence": 0.8,
+    "query": "1601 E Market St, Greensboro, NC, 27411",
+    "checkedAt": "2026-07-30T12:02:47.537Z"
+  },
+  "atl_a4babf91d966684f": {
+    "status": "MATCH",
+    "latitude": 35.063776,
+    "longitude": -78.88135,
+    "matchedAddress": "Orange Street, Fayetteville, NC, USA",
+    "confidence": 0.8,
+    "query": "600 Orange St, Fayetteville, NC, 28301",
+    "checkedAt": "2026-07-30T12:02:52.965Z"
+  },
+  "atl_01b48094955ce4f7": {
+    "status": "MATCH",
+    "latitude": 25.782259,
+    "longitude": -80.197805,
+    "matchedAddress": "819 NW 2nd Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "819 NW 2nd Ave, Miami, FL, 33136",
+    "checkedAt": "2026-07-30T12:02:54.325Z"
+  },
+  "atl_8d2cc8f53ab78fba": {
+    "status": "MATCH",
+    "latitude": 25.782259,
+    "longitude": -80.197805,
+    "matchedAddress": "819 NW 2nd Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "819 NW 2nd Ave, Miami, FL, 33136",
+    "checkedAt": "2026-07-30T12:02:55.637Z"
+  },
+  "atl_e75392728d13fe0b": {
+    "status": "MATCH",
+    "latitude": 25.784407,
+    "longitude": -80.199997,
+    "matchedAddress": "1074 NW 3rd Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "1074 NW 3rd Ave, Miami, FL, 33136",
+    "checkedAt": "2026-07-30T12:02:56.973Z"
+  },
+  "atl_0b47712aaef17d75": {
+    "status": "MATCH",
+    "latitude": 32.083424,
+    "longitude": -81.095327,
+    "matchedAddress": "400 West River Street, Savannah, GA, USA",
+    "confidence": 1,
+    "query": "400 W River St, Savannah, GA, 31401",
+    "checkedAt": "2026-07-30T12:02:58.304Z"
+  },
+  "atl_489aeb3625e4849e": {
+    "status": "MATCH",
+    "latitude": 30.073439,
+    "longitude": -95.992875,
+    "matchedAddress": "University Drive, Prairie View, TX, USA",
+    "confidence": 0.8,
+    "query": "100 University Dr, Prairie View, TX, 77446",
+    "checkedAt": "2026-07-30T12:03:03.713Z"
+  },
+  "atl_0321f6283a59ed88": {
+    "status": "MATCH",
+    "latitude": 25.783048,
+    "longitude": -80.198316,
+    "matchedAddress": "920 NW 2nd Avenue, Miami, FL, USA",
+    "confidence": 1,
+    "query": "920 NW 2nd Ave, Miami, FL, 33136",
+    "checkedAt": "2026-07-30T12:03:05.061Z"
+  },
+  "atl_fe289ff6eaddb42e": {
+    "status": "MATCH",
+    "latitude": 39.287452,
+    "longitude": -76.603958,
+    "matchedAddress": "830 East Pratt Street, Baltimore, MD, USA",
+    "confidence": 1,
+    "query": "830 E Pratt St, Baltimore, MD, 21202",
+    "checkedAt": "2026-07-30T12:03:06.407Z"
+  },
+  "atl_578ac305433246fd": {
+    "status": "MATCH",
+    "latitude": 30.335067,
+    "longitude": -81.66679,
+    "matchedAddress": "829 North Davis Street, Jacksonville, FL, USA",
+    "confidence": 1,
+    "query": "829 N Davis St, Jacksonville, FL, 32202",
+    "checkedAt": "2026-07-30T12:03:07.766Z"
+  },
+  "atl_2f343790176d39a7": {
+    "status": "MATCH",
+    "latitude": 29.144413,
+    "longitude": -83.037464,
+    "matchedAddress": "Cedar Key, FL, USA",
+    "confidence": 0.6,
+    "query": "8630 State Road 24, Cedar Key, FL, 32625",
+    "checkedAt": "2026-07-30T12:03:09.068Z"
+  },
+  "atl_aab213e2c94d313e": {
+    "status": "MATCH",
+    "latitude": 29.144413,
+    "longitude": -83.037464,
+    "matchedAddress": "Cedar Key, FL, USA",
+    "confidence": 0.6,
+    "query": "8630 State Road 24, Cedar Key, FL, 32625",
+    "checkedAt": "2026-07-30T12:03:10.389Z"
+  },
+  "atl_8a7e8640c444ff82": {
+    "status": "MATCH",
+    "latitude": 32.081218,
+    "longitude": -81.089736,
+    "matchedAddress": "101 East River Street, Savannah, GA, USA",
+    "confidence": 1,
+    "query": "101 E River St, Savannah, GA, 31401",
+    "checkedAt": "2026-07-30T12:03:11.731Z"
+  },
+  "atl_20514a2492e9d0f7": {
+    "status": "MATCH",
+    "latitude": 35.770791,
+    "longitude": -78.637768,
+    "matchedAddress": "118 East South Street, Raleigh, NC, USA",
+    "confidence": 1,
+    "query": "118 E South St, Raleigh, NC, 27601",
+    "checkedAt": "2026-07-30T12:03:13.066Z"
+  },
+  "atl_940cca2f7fdd3a20": {
+    "status": "MATCH",
+    "latitude": 38.297122,
+    "longitude": -77.456742,
+    "matchedAddress": "Princess Anne Street, Fredericksburg, VA, USA",
+    "confidence": 0.8,
+    "query": "525 Princess Anne St, Fredericksburg, VA, 22401",
+    "checkedAt": "2026-07-30T12:03:18.390Z"
+  },
+  "atl_015d0d33334d0b97": {
+    "status": "MATCH",
+    "latitude": 38.304253,
+    "longitude": -77.458712,
+    "matchedAddress": "Sophia Street, Fredericksburg, VA, USA",
+    "confidence": 0.8,
+    "query": "801 Sophia St, Fredericksburg, VA, 22401",
+    "checkedAt": "2026-07-30T12:03:23.745Z"
+  },
+  "atl_983a172aed76d939": {
+    "status": "MATCH",
+    "latitude": 37.794996,
+    "longitude": -122.262968,
+    "matchedAddress": "7th Street, Oakland, CA, USA",
+    "confidence": 0.8,
+    "query": "1748 7th St, Oakland, CA, 94607",
+    "checkedAt": "2026-07-30T12:03:29.130Z"
+  },
+  "atl_212fb5366fbb5380": {
+    "status": "MATCH",
+    "latitude": 30.521939,
+    "longitude": -91.185594,
+    "matchedAddress": "801 Harding Boulevard, Comfort, LA, USA",
+    "confidence": 1,
+    "query": "801 Harding Blvd, Baton Rouge, LA, 70813",
+    "checkedAt": "2026-07-30T12:03:30.506Z"
+  },
+  "atl_27ef224979fb6572": {
+    "status": "MATCH",
+    "latitude": 33.745099,
+    "longitude": -84.408829,
+    "matchedAddress": "Spelman Lane Southwest, Atlanta, GA, USA",
+    "confidence": 0.8,
+    "query": "350 Spelman Ln SW, Atlanta, GA, 30314",
+    "checkedAt": "2026-07-30T12:03:35.836Z"
+  },
+  "atl_bd93c4c1e77d1f04": {
+    "status": "MATCH",
+    "latitude": 34.261812,
+    "longitude": -118.428072,
+    "matchedAddress": "Van Nuys Boulevard, Los Angeles, CA, USA",
+    "confidence": 0.8,
+    "query": "13161 Van Nuys Blvd, Pacoima, CA, 91331",
+    "checkedAt": "2026-07-30T12:03:41.160Z"
+  },
+  "atl_5d603a8d918a5f0d": {
+    "status": "MATCH",
+    "latitude": 33.754045,
+    "longitude": -84.379867,
+    "matchedAddress": "209 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "209 Edgewood Ave SE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-30T12:03:42.543Z"
+  },
+  "atl_8a571c4b46be4f1d": {
+    "status": "MATCH",
+    "latitude": 33.754045,
+    "longitude": -84.379867,
+    "matchedAddress": "209 Edgewood Avenue SE, Atlanta, GA, USA",
+    "confidence": 1,
+    "query": "209 Edgewood Ave SE, Atlanta, GA, 30303",
+    "checkedAt": "2026-07-30T12:03:43.883Z"
+  },
+  "atl_7ffed40204a7489b": {
+    "status": "MATCH",
+    "latitude": 38.641695,
+    "longitude": -90.231827,
+    "matchedAddress": "3643 Delmar Boulevard, St. Louis, MO, USA",
+    "confidence": 1,
+    "query": "3643 Delmar Blvd, St. Louis, MO, 63108",
+    "checkedAt": "2026-07-30T12:03:45.248Z"
+  },
+  "atl_6ac99a7662bedb15": {
+    "status": "MATCH",
+    "latitude": 40.808629,
+    "longitude": -73.944519,
+    "matchedAddress": "328 Malcolm X Boulevard, New York, NY, USA",
+    "confidence": 1,
+    "query": "328 Malcolm X Blvd, New York, NY, 10027",
+    "checkedAt": "2026-07-30T12:03:46.571Z"
+  },
+  "atl_c1b7e431bdf8ee5a": {
+    "status": "MATCH",
+    "latitude": 36.168333,
+    "longitude": -86.828524,
+    "matchedAddress": "3500 John A Merritt Boulevard, Nashville, TN, USA",
+    "confidence": 1,
+    "query": "3500 John A Merritt Blvd, Nashville, TN, 37209",
+    "checkedAt": "2026-07-30T12:03:47.904Z"
+  },
+  "atl_2c2ad6015ad8e5e2": {
+    "status": "MATCH",
+    "latitude": 29.734211,
+    "longitude": -95.378442,
+    "matchedAddress": "Cleburne Street, Houston, TX, USA",
+    "confidence": 0.8,
+    "query": "3100 Cleburne St, Houston, TX, 77004",
+    "checkedAt": "2026-07-30T12:03:53.229Z"
+  },
+  "atl_0c8f33928fb263cb": {
+    "status": "MATCH",
+    "latitude": 35.11976,
+    "longitude": -90.038598,
+    "matchedAddress": "998 Mississippi Bl, Memphis, TN, USA",
+    "confidence": 1,
+    "query": "998 Mississippi Blvd, Memphis, TN, 38126",
+    "checkedAt": "2026-07-30T12:03:54.559Z"
+  },
+  "atl_a45d8b3ffa37187c": {
+    "status": "MATCH",
+    "latitude": 38.915444,
+    "longitude": -77.021079,
+    "matchedAddress": "620 T Street NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "620 T St NW, Washington, DC, 20001",
+    "checkedAt": "2026-07-30T12:03:55.891Z"
+  },
+  "atl_ad5a91415ed90f62": {
+    "status": "MATCH",
+    "latitude": 38.917342,
+    "longitude": -77.02898,
+    "matchedAddress": "1215 U Street NW, Washington, DC, USA",
+    "confidence": 1,
+    "query": "1215 U St NW, Washington, DC, 20009",
+    "checkedAt": "2026-07-30T12:03:57.218Z"
+  },
+  "atl_1a6963a5e2e59b37": {
+    "status": "MATCH",
+    "latitude": 32.086363,
+    "longitude": -81.123598,
+    "matchedAddress": "Augusta Avenue, Savannah, GA, USA",
+    "confidence": 0.8,
+    "query": "2050 Augusta Ave, Savannah, GA, 31415",
+    "checkedAt": "2026-07-30T12:04:02.553Z"
+  },
+  "atl_40b7ce9078dd2367": {
+    "status": "MATCH",
+    "latitude": 32.430019,
+    "longitude": -85.706945,
+    "matchedAddress": "1200 West Montgomery Road, Tuskegee, AL, USA",
+    "confidence": 1,
+    "query": "1200 W Montgomery Rd, Tuskegee, AL, 36088",
+    "checkedAt": "2026-07-30T12:04:03.877Z"
+  },
+  "atl_94d4defd7d50c719": {
+    "status": "MATCH",
+    "latitude": 37.559941,
+    "longitude": -77.450708,
+    "matchedAddress": "North Lombardy Street, Richmond, VA, USA",
+    "confidence": 0.8,
+    "query": "1500 N Lombardy St, Richmond, VA, 23220",
+    "checkedAt": "2026-07-30T12:04:09.233Z"
+  },
+  "atl_b07c83a1d59cab6c": {
+    "status": "MATCH",
+    "latitude": 42.340632,
+    "longitude": -71.082228,
+    "matchedAddress": "427 Massachusetts Avenue, Roxbury, MA, USA",
+    "confidence": 1,
+    "query": "427 Massachusetts Ave, Boston, MA, 02118",
+    "checkedAt": "2026-07-30T12:04:10.588Z"
+  },
+  "atl_e1dc230580edede6": {
+    "status": "MATCH",
+    "latitude": 32.778762,
+    "longitude": -79.925877,
+    "matchedAddress": "1 Vendue Range, Charleston, SC, USA",
+    "confidence": 1,
+    "query": "1 Vendue Range, Charleston, SC, 29401",
+    "checkedAt": "2026-07-30T12:04:11.998Z"
+  },
+  "atl_fa285a05d605b78a": {
+    "status": "MATCH",
+    "latitude": 40.674171,
+    "longitude": -73.925293,
+    "matchedAddress": "158 Buffalo Avenue, Brooklyn, NY, USA",
+    "confidence": 1,
+    "query": "158 Buffalo Ave, Brooklyn, NY, 11213",
+    "checkedAt": "2026-07-30T12:04:13.344Z"
+  },
+  "atl_382a33feaeaf4da1": {
+    "status": "MATCH",
+    "latitude": 40.674171,
+    "longitude": -73.925293,
+    "matchedAddress": "158 Buffalo Avenue, Brooklyn, NY, USA",
+    "confidence": 1,
+    "query": "158 Buffalo Ave, Brooklyn, NY, 11213",
+    "checkedAt": "2026-07-30T12:04:15.359Z"
+  },
+  "atl_efb8e9dd54965eb7": {
+    "status": "MATCH",
+    "latitude": 39.709007,
+    "longitude": -83.87864,
+    "matchedAddress": "1055 North Bickett Road, Wilberforce, OH, USA",
+    "confidence": 1,
+    "query": "1055 N Bickett Rd, Wilberforce, OH, 45384",
+    "checkedAt": "2026-07-30T12:04:16.725Z"
+  },
+  "atl_5a8834f91e576853": {
+    "status": "MATCH",
+    "latitude": 29.963998,
+    "longitude": -90.107371,
+    "matchedAddress": "1 Drexel Drive, New Orleans, LA, USA",
+    "confidence": 1,
+    "query": "1 Drexel Dr, New Orleans, LA, 70125",
+    "checkedAt": "2026-07-30T12:04:18.051Z"
+  },
+  "atl_1c1aa2d761ba58de": {
+    "status": "MATCH",
+    "latitude": 28.618568,
+    "longitude": -81.38205,
+    "matchedAddress": "344 E Kennedy Blvd, Maitland, FL, USA",
+    "confidence": 1,
+    "query": "344 E Kennedy Blvd, Eatonville, FL, 32751",
+    "checkedAt": "2026-07-30T12:04:19.412Z"
+  }
+}

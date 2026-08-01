@@ -1,0 +1,4 @@
+import { ChargingStation, calculateDistance, fetchChargingStations } from "./chargingStationService";
+export type Point={latitude:number;longitude:number};
+export function sampleRoute(points:Point[],count=8){if(points.length<=count)return points;return Array.from({length:count},(_,i)=>points[Math.round(i*(points.length-1)/(count-1))]);}
+export async function fetchStationsAlongRoute(points:Point[],miles=6){const samples=sampleRoute(points);const unique=new Map<number,ChargingStation>();for(let i=0;i<samples.length;i+=2){const batch=await Promise.allSettled(samples.slice(i,i+2).map(p=>fetchChargingStations(p.latitude,p.longitude,miles)));batch.forEach(x=>{if(x.status==="fulfilled")x.value.forEach(s=>unique.set(s.id,s));});}return[...unique.values()].filter(s=>Math.min(...samples.map(p=>calculateDistance(p.latitude,p.longitude,s.latitude,s.longitude)))<=miles).slice(0,100);}
