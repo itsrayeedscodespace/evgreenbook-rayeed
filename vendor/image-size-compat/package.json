@@ -1,0 +1,9 @@
+{
+  "name": "@greenbook/image-size-compat",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "@greenbook/image-size-core": "npm:image-size@^2.3.0"
+  }
+}

@@ -16,7 +16,8 @@
     "data:upload-geocodes": "node ./scripts/greenbook/upload-approved-geocodes.mjs",
     "data:upload": "node ./scripts/greenbook/upload-firestore.mjs",
     "lint": "expo lint",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "test:assets": "node --test scripts/image-size-compat.test.cjs"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",
@@ -62,13 +63,27 @@
     "yup": "^1.7.1"
   },
   "devDependencies": {
+    "@greenbook/image-size-core": "npm:image-size@^2.3.0",
     "@types/react": "~19.1.0",
     "eslint": "^9.25.0",
     "eslint-config-expo": "~10.0.0",
     "exceljs": "^4.4.0",
-    "firebase-admin": "^13.4.0",
+    "firebase-admin": "^14.5.1",
     "prettier": "^3.6.2",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "overrides": {
+    "@grpc/grpc-js@<1.13.6": "^1.14.7",
+    "decode-uri-component@<=0.5.0": "^0.5.1",
+    "glob@>=9 <14.0.6": "^15.0.0",
+    "minimatch@>=7 <11.0.8": "^11.0.10",
+    "postcss@<8.5.23": "^8.5.23",
+    "tar@<=8.0.1": "^8.0.5",
+    "uuid@>=8 <11.1.1": "^11.1.1",
+    "image-size": "file:vendor/image-size-compat"
+  }
 }

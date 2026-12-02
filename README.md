@@ -4,7 +4,7 @@ EV GreenBook is an Expo/React Native Android app for finding EV charging station
 
 ## Prerequisites
 
-- Node.js LTS and npm
+- Node.js 24 LTS (see `.nvmrc`) and npm
 - Visual Studio Code
 - Android Studio with the Android SDK and an Android Virtual Device (AVD)
 - A Firebase project
@@ -15,7 +15,7 @@ EV GreenBook is an Expo/React Native Android app for finding EV charging station
 2. In the VS Code terminal, install dependencies:
 
    ```powershell
-   npm install
+   npm ci
    ```
 
 3. Copy `.env.example` to `.env.local` and fill in the values described below:
@@ -64,7 +64,7 @@ Then use `npx expo start --dev-client` on later runs. Make sure `adb devices` li
 6. Install and sign in to the Firebase CLI, select the new project, and deploy the included rules and indexes:
 
    ```powershell
-   npm install --global firebase-tools
+   npm ci --global firebase-tools
    firebase login
    firebase use --add
    firebase deploy --only firestore:rules,firestore:indexes
@@ -100,3 +100,18 @@ npm run lint       # Check source code
 ## Secret handling
 
 `.env.local`, service-account JSON files, dependencies, Expo state, Android build output, and IDE settings are ignored by Git. Commit `.env.example`, but never commit populated credentials. If any previous key was committed or shared, blanking the local file is not enough: revoke or rotate that key in its provider dashboard.
+
+## Maintenance checks
+
+CI runs a clean install, lint, asset compatibility tests, a dependency audit, and both iOS and Android JavaScript bundle exports. These exports require no service credentials; they do not replace a native device build or Firebase/Maps integration testing. The existing web export is not supported because the app imports native Maps components.
+
+```sh
+npm ci --ignore-scripts
+npm run lint
+npm run test:assets
+npm audit --audit-level=moderate
+npx expo export --platform ios --max-workers 2
+npx expo export --platform android --max-workers 2
+```
+
+Security overrides retain Expo SDK 54 while updating vulnerable transitive packages. Metro 0.83 calls image-size with file paths, while patched image-size 2 accepts bytes: `vendor/image-size-compat` reads those local build inputs and delegates parsing to the patched package. The root npm alias ensures that dependency is installed for npm's linked local package. Tests cover both path and byte inputs and reject invalid image data. The Firebase Admin major update applies only to the local data-import tools; no data upload is performed by CI.
